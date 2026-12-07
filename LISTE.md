@@ -26,8 +26,6 @@ Bu kaydı konuşmacılara ve zamanlara ayırarak yazıya dök, sonra 5 maddelik 
 
 ---
 
----
-
 ## 6 Aralık 2026 — İşini 10 kat hızlandıran 5 hazır prompt
 
 ChatGPT, Claude, Gemini… hangisini kullanıyorsan kopyala, köşeli parantezleri kendi bilginle doldur, gönder.
