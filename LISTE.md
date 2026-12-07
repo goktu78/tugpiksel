@@ -5,7 +5,7 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
-## 7 Aralık 2026 — Claude'a ses dinletme: audio-transcriber skill'i
+## 7 Aralık 2026 — 20:30 videosu: Claude'a ses dinletme, audio-transcriber skill'i
 
 Claude ses dosyalarını kendi başına dinleyemiyor. Bu skill sesi Whisper ile yazıya çevirip Claude'a okutuyor.
 
@@ -23,6 +23,43 @@ Bu kaydı konuşmacılara ve zamanlara ayırarak yazıya dök, sonra 5 maddelik 
 ```
 
 💡 Skill Faster-Whisper/Whisper kullanıyor, API anahtarı istemiyor. Bilgisayarında Python ve ffmpeg kurulu değilse kurulum bunları isteyebilir. Üçüncü taraf bir skill olduğu için kurmadan önce GitHub sayfasına göz at.
+
+---
+
+## 7 Aralık 2026 — 19:00 videosu: Ctrl + V'nin büyük kardeşi, Win + V
+
+Windows 10 ve 11'de pano geçmişi: son kopyaladığın 25 öğe (yazı, link, ekran görüntüsü) tek tuşta.
+
+### Nasıl açılır
+1. **Win + V**'ye bas.
+2. İlk seferde çıkan **Aç** düğmesine tıkla (ya da Ayarlar → Sistem → Pano → **Pano geçmişi**'ni aç).
+3. Bundan sonra kopyaladığın her şey listeye düşer. Birine tıkla, olduğun yere yapışsın.
+
+### İşe yarayan ayrıntılar
+- Sık kullandığın metni **sabitle** (öğenin yanındaki ··· → Sabitle). Sabitlenenler bilgisayarı kapatsan da silinmez.
+- Sabitlenmemiş öğeler yeniden başlatınca temizlenir.
+- Ayarlar → Sistem → Pano → **Cihazlar arasında eşitle** ile aynı Microsoft hesabındaki bilgisayarlar arasında da kullanabilirsin (isteğe bağlı).
+
+💡 Şifre gibi hassas şeyleri kopyaladıysan listeden ··· → Sil ile kaldır.
+
+---
+
+## 7 Aralık 2026 — 13:00 videosu: Bilgisayarına program kurmana gerek bırakmayan 5 site
+
+Hepsi tarayıcıda çalışıyor, kurulum yok.
+
+1. **Squoosh** — https://squoosh.app
+   Fotoğrafı kalitesini gözle görülür bozmadan küçültür, formatını çevirir (JPG, WebP, AVIF…). İşlem tarayıcında yapılır, ücretsiz.
+2. **Excalidraw** — https://excalidraw.com
+   Elle çizilmiş görünümlü şema, akış çizelgesi, taslak. Ücretsiz; linkle paylaşıp birlikte çizebilirsin.
+3. **iLovePDF** — https://www.ilovepdf.com
+   PDF birleştir, böl, sıkıştır, Word/Excel'e çevir. Temel araçlar ücretsiz (dosya boyutu ve sayı sınırı var).
+4. **Remove.bg** — https://www.remove.bg
+   Fotoğrafın arka planını saniyeler içinde siler. Ücretsiz indirme düşük çözünürlükte; tam çözünürlük kredi ister.
+5. **Wormhole** — https://wormhole.app
+   10 GB'a kadar dosyayı uçtan uca şifreli linkle gönderir. Linkler bir süre sonra kendiliğinden silinir.
+
+💡 Kişisel belgeleri yüklemeden önce sitenin gizlilik notuna göz at; Squoosh dosyayı hiç yüklemeden tarayıcında işler.
 
 ---
 
