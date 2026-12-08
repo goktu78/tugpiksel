@@ -5,6 +5,36 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
+## 8 Aralık 2026 — 20:30 videosu: Telefonunda açık bırakmaman gereken 5 ayar
+
+Hepsi ücretsiz, birkaç dokunuş. Menü adları telefon markasına ve sürüme göre biraz değişebilir; bulamazsan Ayarlar'ın arama kutusuna adını yaz.
+
+### 1. Uygulama takibi / reklam kimliği
+- **iPhone:** Ayarlar → Gizlilik ve Güvenlik → **Takip** → "Uygulamaların Takip İstemesine İzin Ver"i kapat. ([Apple](https://support.apple.com/en-us/102420))
+- **Android:** Ayarlar → Gizlilik → Reklamlar (bazı sürümlerde "Reklamlar ve Dil ve giriş") → **Reklam kimliğini sil** ya da sıfırla. ([Google](https://support.google.com/googleplay/android-developer/answer/6048248))
+
+### 2. Kesin konum
+Hava durumu, market, sosyal medya gibi uygulamaların evinin tam yerini bilmesine gerek yok; yaklaşık konum yeter.
+- **iPhone:** Ayarlar → Gizlilik ve Güvenlik → Konum Servisleri → uygulamayı seç → **Kesin Konum**'u kapat. ([Apple](https://support.apple.com/en-us/102647))
+- **Android:** Ayarlar → Konum → Uygulama konum izinleri → uygulamayı seç → **Tam konumu kullan**'ı kapat. ([Google](https://support.google.com/android/answer/6179507))
+
+### 3. Kilit ekranında bildirim içeriği
+Telefon masadayken gelen mesajın ve doğrulama kodunun herkese görünmesini engeller.
+- **iPhone:** Ayarlar → Bildirimler → **Önizlemeleri Göster** → "Kilitli Değilken" ya da "Hiçbir Zaman". ([Apple](https://support.apple.com/guide/iphone/change-notification-settings-iph7c3d96bab/ios))
+- **Android:** Ayarlar → Bildirimler → Kilit ekranındaki bildirimler → **hassas içeriği gizle** (Pixel'de: Ayarlar → Güvenlik ve gizlilik → Diğer güvenlik ayarları → Kilit ekranındaki bildirimler). ([Google](https://support.google.com/android/answer/9079661))
+
+### 4. Wi-Fi ağlarına otomatik katılma
+Kafe, havalimanı gibi bir kez bağlandığın açık ağlara telefon kendiliğinden tekrar bağlanmasın.
+- **iPhone:** Ayarlar → Wi-Fi → ağın yanındaki (i) → **Otomatik Katıl**'ı kapat ya da "Bu Ağı Unut". ([Apple](https://support.apple.com/en-us/102480))
+- **Android:** Ayarlar → Ağ ve internet → Wi-Fi → kayıtlı ağa dokun → **Unut** (bazı telefonlarda "Otomatik bağlan"ı kapatma seçeneği de var).
+
+### 5. Fotoğraflardaki konum bilgisi
+Çektiğin fotoğrafın içine nerede çekildiği yazılıyor; paylaşınca ev adresin ele geçebilir.
+- **iPhone:** Ayarlar → Gizlilik ve Güvenlik → Konum Servisleri → **Kamera** → "Hiçbir Zaman". Tek bir fotoğrafı paylaşırken: Paylaş → **Seçenekler** → Konum'u kapat. ([Apple](https://support.apple.com/guide/personal-safety/manage-location-metadata-in-photos-ips0d7a5df82/web))
+- **Android:** Ayarlar → Konum → Uygulama konum izinleri → **Kamera** → "İzin verme" (ya da Kamera uygulamasının kendi ayarlarında konum kaydetmeyi kapat).
+
+---
+
 ## 8 Aralık 2026 — 19:00 videosu: Android telefonu hızlı gösteren gizli ayar (animasyon ölçeği)
 
 Telefon yavaşladı sanıyorsun ama çoğu zaman her açılışta ve geçişte animasyonu bekliyorsun. Animasyonları yarıya indirince uygulamalar anında açılıyormuş gibi gelir. Ücretsiz, uygulama gerekmez, istediğin an geri alınır.
