@@ -5,6 +5,54 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
+## 8 Aralık 2026 — 19:00 videosu: Android telefonu hızlı gösteren gizli ayar (animasyon ölçeği)
+
+Telefon yavaşladı sanıyorsun ama çoğu zaman her açılışta ve geçişte animasyonu bekliyorsun. Animasyonları yarıya indirince uygulamalar anında açılıyormuş gibi gelir. Ücretsiz, uygulama gerekmez, istediğin an geri alınır.
+
+### 1. Geliştirici seçeneklerini aç
+- **Pixel ve çoğu Android:** Ayarlar → Telefon hakkında → **Derleme numarası**'na 7 kez dokun ("Artık geliştiricisiniz!" yazısı çıkar).
+- **Samsung:** Ayarlar → Telefon hakkında → Yazılım bilgileri → **Yapım numarası**'na 7 kez dokun.
+- Ekran kilidi şifreni sorabilir. Menü artık Ayarlar'da (Pixel'de Ayarlar → Sistem → Geliştirici seçenekleri, Samsung'da Ayarlar'ın en altında).
+
+### 2. Animasyonları yarıya indir
+Geliştirici seçenekleri içinde **Çizim** bölümüne in, şu üçünü **0,5x** yap:
+- Pencere animasyonu ölçeği
+- Geçiş animasyonu ölçeği
+- Animatör süre ölçeği
+
+💡 "Animasyon kapalı" da seçebilirsin ama 0,5x daha doğal görünür. Beğenmezsen üçünü tekrar 1x yap. Geliştirici seçeneklerindeki başka ayarlara bilmeden dokunma.
+
+Kaynak: [Android geliştirici belgeleri](https://developer.android.com/studio/debug/dev-options)
+
+---
+
+## 8 Aralık 2026 — 13:00 videosu: Claude'un illegal özelliklerini kullanıyormuşsun gibi hissettiren 3 skill
+
+Üçü de Anthropic'in resmi skill deposunda: [github.com/anthropics/skills](https://github.com/anthropics/skills) (açık kaynak, Apache 2.0).
+
+1. **skill-creator:** Her gün yaptığın bir işi anlat, Claude o iş için sana özel yeni bir skill yazsın, test etsin ve iyileştirsin.
+2. **canvas-design:** Poster, afiş, davetiye gibi tasarımları PNG ve PDF olarak hazırlar.
+3. **webapp-testing:** Bilgisayarında çalışan siteni Playwright ile gerçek bir tarayıcıda açar, tıklar, ekran görüntüsü alır, hataları ve konsol kayıtlarını gösterir.
+
+### claude.ai'de (Free, Pro, Max, Team, Enterprise)
+1. Ayarlar → Capabilities: **kod çalıştırma ve dosya oluşturma** açık olsun.
+2. **Customize → Skills**'e gir, Anthropic'in hazır skill'lerini aç/kapat.
+3. Kendi skill'ini yüklemek için: Skills'te **+** → Create skill → Upload a skill → klasörün ZIP'i.
+
+### Claude Code'da
+```
+/plugin marketplace add anthropics/skills
+/plugin install example-skills@anthropic-agent-skills
+```
+Sonra sadece adını an:
+```
+skill-creator skill'ini kullan: her pazartesi yaptığım haftalık raporu benim için bir skill'e çevir.
+```
+
+💡 Ücretsiz. Kaynak: [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude)
+
+---
+
 ## 7 Aralık 2026 — 20:30 videosu: Claude'a ses dinletme, audio-transcriber skill'i
 
 Claude ses dosyalarını kendi başına dinleyemiyor. Bu skill sesi Whisper ile yazıya çevirip Claude'a okutuyor.
