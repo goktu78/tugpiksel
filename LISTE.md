@@ -5,6 +5,118 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
+## 9 Aralık 2026 — 20:30 videosu: İş başvurusunda kullanacağın 4 hazır prompt
+
+ChatGPT, Claude, Gemini, hangisini kullanıyorsan çalışır. Köşeli parantezlerin içini kendi bilginle doldur. Yapay zekâ ne yazarsa yazsın göndermeden önce oku: rakamları, tarihleri ve deneyimleri kendin kontrol et.
+
+### 1. CV'yi ilana uyarlama
+```
+Aşağıda bir iş ilanı ve CV'm var. İlandaki anahtar becerileri ve şartları çıkar,
+CV'mde hangilerinin eksik ya da zayıf göründüğünü söyle. Sonra deneyim maddelerimi
+bu ilana göre yeniden yaz: her madde güçlü bir fiille başlasın, mümkünse sayıyla
+sonuç göstersin. Uydurma deneyim ya da beceri ekleme; bilmediğin yeri bana sor.
+
+İLAN: [ilan metnini yapıştır]
+CV: [CV'ni yapıştır]
+```
+
+### 2. Klişesiz ön yazı
+```
+Bu ilan için [şirket adı]'na 200 kelimeyi geçmeyen bir ön yazı yaz. İlk cümle klişe
+olmasın ("Bu pozisyona başvurmaktan heyecan duyuyorum" gibi cümleler yasak).
+İlandaki en önemli iki şartı CV'mden somut birer örnekle bağla. Son paragrafta
+görüşme talebini net ama kibar iste. Ton: samimi ve profesyonel.
+
+İLAN: [...]
+CV: [...]
+```
+
+### 3. Yapay zekâyla mülakat provası
+```
+Sen bu ilanın işe alım yöneticisisin. Benimle mülakat yap: soruları TEK TEK sor ve
+cevabımı bekle. Her cevabımdan sonra 10 üzerinden puan ver, neyi eksik bıraktığımı
+söyle ve STAR yöntemine (Durum, Görev, Eylem, Sonuç) göre daha iyi bir cevap örneği
+göster. Toplam 6 soru sor: 2 teknik, 2 davranışsal, 1 "Neden bu şirket?",
+1 "Zayıf yönün ne?". Sonunda genel bir değerlendirme yap.
+
+İLAN: [...]
+```
+İpucu: Sesli modda (telefon uygulamalarında mikrofon simgesi) yaparsan gerçek mülakata çok daha yakın olur.
+
+### 4. Maaş görüşmesi metni
+```
+[Şehir]'de [pozisyon] için [X] yıl deneyimle teklif aldım: [teklif]. Beklentim [rakam].
+İşverenle konuşurken kullanacağım kibar ama net bir maaş görüşmesi metni yaz:
+teşekkür, şirkete katacağım 2 somut değer, rakamım ve gerekçesi. "Bütçemiz bu kadar"
+cevabına karşı maaş dışı seçenekler öner (yan haklar, uzaktan çalışma günleri,
+6 ay sonra maaş değerlendirmesi). Karşı tarafın verebileceği 3 itiraza da kısa cevaplar hazırla.
+```
+⚠️ Piyasa maaşını yapay zekâdan değil, gerçek kaynaklardan öğren (ilan sitelerindeki maaş bilgileri, sektör maaş anketleri, aynı işi yapan tanıdıklar).
+
+---
+
+## 9 Aralık 2026 — 19:00 videosu: Ekranda gördüğün her şeyi Chrome'da arat (Google Lens)
+
+Ücretsiz, Chrome'un içinde hazır, uzantı gerekmez. Tek şart: Google varsayılan arama motorun olsun.
+
+- **Bilgisayarda:** Chrome'da bir sayfayı aç → sayfaya sağ tıkla → **Bu sekmeyi Google Lens ile arayın**. (Ya da sağ üstteki ⋮ Diğer menüsünden aynı seçenek.)
+- Sonra sayfada istediğin yere tıkla, metni vurgula ya da sürükleyerek bir alan seç. Sonuçlar sağdaki yan panelde açılır; ürünse benzerleri ve fiyatları, bitki/hayvansa adı, yazıysa çeviri ve açıklama.
+- Yan panelin altındaki **Ek soru sorun** çubuğuna seçtiğin şey hakkında soru yazabilirsin.
+- Bir resmin üstüne sağ tıklayınca da menüde Google Lens ile arama seçeneği çıkar.
+- Kapatmak için **Esc**.
+- Resmi yardım sayfası: [Chrome'da Google Lens ile arama yapma](https://support.google.com/chrome/answer/15086890?hl=tr)
+- Gizlilik notu: Lens'i kullandığında sayfanın ekran görüntüsü Google'a gönderilir (Google'ın açıklamasına göre yalnız sorgu için geçici tutulur).
+
+---
+
+## 9 Aralık 2026 — 13:00 videosu: Kurunca silmek istemeyeceğin 3 bedava program
+
+Üçü de açık kaynak, ücretsiz ve resmi GitHub sayfasından indiriliyor.
+
+### 1. Upscayl — bulanık fotoğrafı yapay zekâyla büyüt
+- Düşük çözünürlüklü fotoğrafı 4 kata kadar büyütüp netleştirir. Kendi bilgisayarında çalışır, fotoğrafın internete yüklenmez.
+- Windows 10+, macOS, Linux. İndir: [github.com/upscayl/upscayl/releases](https://github.com/upscayl/upscayl/releases/latest)
+- Kullanım: **Select Image** → model seç (General Photo) → **Upscayl**.
+- ⚠️ Vulkan destekli bir ekran kartı ister; bazı dahili (iGPU) grafiklerde çalışmayabilir.
+
+### 2. LocalSend — telefondan bilgisayara kablosuz dosya
+- Aynı Wi-Fi'deki cihazlar arasında dosya ve mesaj gönderir, internet ya da hesap gerekmez, bağlantı şifreli (HTTPS).
+- iPhone, Android, Windows, macOS, Linux. İndir: [localsend.org](https://localsend.org) · [GitHub](https://github.com/localsend/localsend)
+- Kullanım: iki cihazda da uygulamayı aç → **Send** → dosyayı seç → karşı cihazı seç → karşıda **Accept**.
+
+### 3. QuickLook — Windows'ta boşluk tuşuyla önizleme
+- Dosyayı seçip **Boşluk** tuşuna basınca açmadan önizler: fotoğraf, video, PDF, zip, kod dosyası…
+- Windows. [Microsoft Store](https://www.microsoft.com/store/apps/9nv4bs3l1h4s) ya da [GitHub](https://github.com/QL-Win/QuickLook/releases)
+- Kapatmak için tekrar **Boşluk** ya da **Esc**; ok tuşlarıyla sonraki dosyaya geç.
+
+---
+
+## 9 Aralık 2026 — Carousel: Notion'a, Figma'ya, Acrobat'a para verme — GitHub'daki 5 bedava muadili
+
+Hepsi açık kaynak ve ücretsiz kullanılabiliyor.
+
+### 1. AppFlowy — Notion yerine
+- Notlar, görev panoları, tablolar ve wiki tek yerde. Verilerin kendi cihazında kalır, istersen eşitlersin.
+- Windows, macOS, Linux, iPhone, Android. [appflowy.com](https://appflowy.com) · [GitHub](https://github.com/AppFlowy-IO/AppFlowy)
+
+### 2. Penpot — Figma yerine
+- Tarayıcıda çalışan arayüz ve tasarım aracı. Ekibinle aynı dosyada çalışırsın, tasarımın CSS kodunu da gösterir. Ücretsiz planı var.
+- [penpot.app](https://penpot.app) · [GitHub](https://github.com/penpot/penpot)
+
+### 3. Joplin — Evernote yerine
+- Not uygulaması. Evernote notlarını (.enex) içeri alır, Dropbox ya da OneDrive ile cihazlar arasında eşitler.
+- Windows, macOS, Linux, iPhone, Android. [joplinapp.org](https://joplinapp.org) · [GitHub](https://github.com/laurent22/joplin)
+
+### 4. Flameshot — ekran görüntüsü aracı
+- Ekran görüntüsü alırken üstüne ok, kutu, yazı ekler, bulanıklaştırır.
+- Windows, macOS, Linux. [flameshot.org](https://flameshot.org) · [GitHub](https://github.com/flameshot-org/flameshot)
+
+### 5. Stirling-PDF — Acrobat yerine
+- 50'den fazla PDF aracı: birleştir, böl, imzala, sıkıştır, Word'e çevir, OCR.
+- Masaüstü uygulaması ve tarayıcı sürümü. [stirlingpdf.com](https://www.stirlingpdf.com) · [GitHub](https://github.com/Stirling-Tools/Stirling-PDF)
+
+---
+
 ## 8 Aralık 2026 — 20:30 videosu: Telefonunda açık bırakmaman gereken 5 ayar
 
 Hepsi ücretsiz, birkaç dokunuş. Menü adları telefon markasına ve sürüme göre biraz değişebilir; bulamazsan Ayarlar'ın arama kutusuna adını yaz.
