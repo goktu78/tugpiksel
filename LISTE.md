@@ -5,6 +5,88 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
+## 10 Aralık 2026 — 20:30 videosu: Bedava yapay zekâ sertifikası ya da rozeti veren 5 kurs
+
+Beşi de 10 Aralık 2026'da resmi sayfalarından kontrol edildi. Hepsi ücretsiz, hepsi başlangıç seviyesi, kod bilmen gerekmiyor. Üçü "sertifika" değil dijital rozet ya da kupa veriyor, yanlarına yazdım.
+
+### 1. BTK Akademi: Üretken Yapay Zekâya Giriş (Türkçe)
+- Ne alıyorsun: **katılım sertifikası**, e-Devlet üzerinden doğrulanabiliyor.
+- Süre: yaklaşık 5 saat 40 dakika. Videoların en az %50'sini izlemen ve son testi geçmen gerekiyor.
+- Kime uygun: Türkçe öğrenmek isteyen herkes. İlk bundan başla.
+- Link: [btkakademi.gov.tr › Üretken Yapay Zekâya Giriş](https://www.btkakademi.gov.tr/portal/course/uretken-yapay-zekaya-giris-45762)
+- Daha kısası: [Yapay Zekâ Dünyasına Giriş](https://www.btkakademi.gov.tr/portal/course/yapay-zeka-dunyasina-giris-57867) (1 saat 46 dakika)
+
+### 2. Elements of AI: Introduction to AI (İngilizce)
+- Ne alıyorsun: Helsinki Üniversitesi ve MinnaLearn'ün kursundan **ücretsiz sertifika**.
+- Süre: 6 bölüm. Alıştırmaların %90'ını yapman, en az %50'sini doğru cevaplaman ve birkaç akran değerlendirmesi yapman gerekiyor.
+- ⚠️ İkinci kursun (Building AI) sertifikası ücretli (50 €). Bedava olan ilk kurs.
+- Link: [course.elementsofai.com](https://course.elementsofai.com/)
+
+### 3. OpenAI Academy: AI Foundations (İngilizce)
+- Ne alıyorsun: **dijital rozet**. Değerlendirmede %80 ve üstü alman gerekiyor.
+- Süre: yaklaşık 70 dakika, listenin en kısası. ChatGPT hesabı yetiyor.
+- Link: [academy.openai.com › AI Foundations](https://academy.openai.com/public/courses/ai-foundations-dnq5w)
+
+### 4. Claude Academy: AI Fluency, Framework and foundations (İngilizce)
+- Ne alıyorsun: **tamamlama rozeti**. Ücretli plan gerekmiyor, Claude hesabı yetiyor.
+- Süre: 14 ders, yaklaşık 4 saat.
+- ⚠️ Anthropic'in ayrı sertifika sınavları ücretli, bu kurs değil.
+- Link: [academy.claude.com › AI Fluency](https://academy.claude.com/courses/ai-fluency-framework-foundations)
+
+### 5. Microsoft Learn: AI Fluency (Türkçe sayfası var)
+- Ne alıyorsun: her modül için **rozet**, yolun sonunda **kupa** (Microsoft Learn profilinde görünür, sertifika değildir).
+- Süre: yaklaşık 4 saat 38 dakika.
+- Link: [learn.microsoft.com › AI Fluency](https://learn.microsoft.com/tr-tr/training/paths/ai-fluency/)
+
+**Hangisinden başlayayım?** CV'ne Türkçe bir belge lazımsa 1. Bir saatin varsa 3. İngilizcen iyiyse ve gerçekten öğrenmek istiyorsan 2.
+
+**CV'ne nasıl yazarsın:** `Üretken Yapay Zekâya Giriş, BTK Akademi (katılım sertifikası, 2026)`. Rozet veren kurslarda "sertifika" yazma, "dijital rozet" yaz ve doğrulama linkini ekle.
+
+---
+
+## 10 Aralık 2026 — 19:00 videosu: Gemini'ye gelen Nano Banana 3 ile fotoğraftan bedava silme
+
+Google bunu 8 Aralık 2026'da yayınladı. Ücretsiz hesaplarda da var, 18 yaş ve üstü için. Kademeli açılıyor: sende henüz yoksa birkaç gün sonra tekrar bak.
+
+- **Aç:** [gemini.google.com](https://gemini.google.com) (bilgisayar) ya da Gemini uygulaması (Android 17.80+, iOS 1.2026.4770304+).
+- **Düzenleyiciye gir:** fotoğrafını yükle, düzenlenecek görselin üstüne tıkla.
+- **Erase (silgi):** istemediğin şeyin üstünü boya, siler ve arkasını doldurur.
+- **Select (seç):** tek bir nesneyi ya da kişiyi seç (görselde bir noktaya basılı da tutabilirsin), ne olacağını yaz.
+- **Restyle:** görselin stilini değiştirir. **Resize:** en boy oranını değiştirir. **Undo / Redo** ile geri alabilirsin.
+- **Şeffaf arka plan:** isteğine "arka planı şeffaf olsun" ya da "şu nesneyi şeffaf arka plana çıkar" yaz, PNG olarak iner.
+- **Kendi stilin:** [gemini.google.com/library/styles/create](https://gemini.google.com/library/styles/create) adresinde stil oluştur, isteğinde `@stilismi` yazarak kullan.
+- Tek istekte en fazla 4 görsel (Pro ve Ultra'da 10). Ücretsiz planda indirme çözünürlüğü 1K. Kullanım limiti var.
+
+Denemelik istekler:
+```
+Arkadaki insanları sil, gökyüzü ve zemin aynı kalsın.
+Sadece tişörtün rengini koyu yeşil yap, başka hiçbir şeye dokunma.
+Bu kupayı şeffaf arka plana çıkar, PNG olarak ver.
+```
+- Her görselde görünmez SynthID damgası ve C2PA bilgisi var; yapay zekâ ile düzenlendiği doğrulanabilir.
+- Kaynaklar: [Google duyurusu](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/) · [Gemini yardım sayfası](https://support.google.com/gemini/answer/14286560?hl=en)
+
+---
+
+## 10 Aralık 2026 — 13:00 videosu: Her gün zaman kazandıran 5 Windows kısayolu
+
+Hepsi Windows'ta (4 numara tarayıcıda) hazır, kurulum yok.
+
+| Kısayol | Ne yapar |
+|---|---|
+| **Win + Shift + S** | Ekranın seçtiğin bölgesini keser, panoya kopyalar. **Ctrl + V** ile yapıştır. |
+| **Win + .** (nokta) | Emoji, GIF ve simge panelini açar. Yazı yazarken bas. |
+| **Win + Ctrl + D** | Yeni, boş bir masaüstü açar. |
+| **Ctrl + Shift + T** | Chrome, Edge ve Firefox'ta son kapattığın sekmeyi geri açar. Tekrar bas, bir öncekini de açar. |
+| **Win + D** | Masaüstünü gösterir. Tekrar basınca pencereler geri gelir. |
+
+Bunlarla birlikte işine yarar:
+- **Win + Ctrl + ← / →** masaüstleri arasında geçiş, **Win + Ctrl + F4** açık masaüstünü kapatma, **Win + Sekme** hepsini görme.
+- **Win + Shift + M** simge durumuna küçülttüğün pencereleri geri getirir.
+- Resmi liste: [Windows'da klavye kısayolları (Microsoft)](https://support.microsoft.com/tr-tr/windows/windows-da-klavye-k%C4%B1sayollar%C4%B1-dcc61a57-8ff0-cffe-9796-cb9706c75eec)
+
+---
+
 ## 9 Aralık 2026 — 20:30 videosu: İş başvurusunda kullanacağın 4 hazır prompt
 
 ChatGPT, Claude, Gemini, hangisini kullanıyorsan çalışır. Köşeli parantezlerin içini kendi bilginle doldur. Yapay zekâ ne yazarsa yazsın göndermeden önce oku: rakamları, tarihleri ve deneyimleri kendin kontrol et.
