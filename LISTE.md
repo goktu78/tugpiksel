@@ -5,6 +5,98 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
+## 11 Aralık 2026 — 20:30 videosu: Bu 5 mesajdan biri geldiyse dolandırılıyorsun
+
+Videodaki beş mesaj gerçek örneklerin yeniden yazılmış hali. Hepsinde aynı taktik var: **acele ettirmek, linke bastırmak, bilgi ya da para almak.**
+
+### 1. "Kargon gümrükte, ücreti öde"
+- Nasıl anlaşılır: beklemediğin bir gönderi, küçük bir ücret (30–60 TL gibi), "24 saat içinde" baskısı ve kısa link.
+- Ne yap: linke basma. Gerçekten bir gönderin varsa takip numarasını kargo firmasının **kendi uygulamasına ya da sitesine sen yazarak** bak.
+
+### 2. "Vergi iaden hazır" (e-Devlet / Gelir İdaresi gibi görünen)
+- Nasıl anlaşılır: para iadesi vaadi + link + kart bilgisi istemek.
+- Ne yap: linke basma. Bir hakkın varsa **turkiye.gov.tr** adresini tarayıcıya kendin yazıp giriş yaparak kontrol et.
+
+### 3. "Hesabın askıya alındı, bilgilerini doğrula" (banka gibi görünen)
+- Nasıl anlaşılır: korkutan dil, link, şifre ya da kart bilgisi istemek. Türkiye Bankalar Birliği'nin uyarısı: SMS, e-posta ya da sosyal medyadaki linklere kaynağından emin olmadan tıklama, şifreni kimseyle paylaşma.
+- Ne yap: bankanı **kartının arkasındaki numaradan** ya da kendi mobil uygulamasından ara.
+
+### 4. "Anne/baba, bu benim yeni numaram"
+- Nasıl anlaşılır: tanımadığın numara, "eski telefon bozuldu", hemen ardından acil para isteği.
+- Ne yap: para gönderme. Kişiyi **eski, bildiğin numarasından ara** ya da sadece ikinizin bileceği bir şey sor.
+
+### 5. "Evden beğeni yap, günde bin lira kazan"
+- Nasıl anlaşılır: kolay para, önce küçük ödemelerle güven, sonra "görev için" senden para ya da IBAN istemek.
+- Ne yap: cevap verme, engelle ve bildir. Hesabını ya da IBAN'ını kimseye kullandırma.
+
+### Linke bastıysan ya da bilgi verdiysen, hemen
+1. **Bankanı ara**, kartını ve hesabını dondurt; para çıktıysa işlemin geri alınması için hemen başvur.
+2. Linkte girdiğin şifreyi **her yerde değiştir**, iki adımlı doğrulamayı aç.
+3. Uygulama yüklediysen sil, telefonundaki bankacılık uygulamasından şüpheli işlemleri kontrol et.
+4. Para kaybettiysen en yakın polis merkezine ya da Cumhuriyet Başsavcılığına delillerle (ekran görüntüsü, numara, IBAN) başvur. Acil durumda **112**.
+
+### Nereye bildirilir
+- Sahte site/link: Siber Güvenlik Başkanlığı ihbar formu → [siberguvenlik.gov.tr/ihbar](https://siberguvenlik.gov.tr/ihbar) · ihbar@siberguvenlik.gov.tr
+- Siber dolandırıcılık: EGM → [onlineislemler.egm.gov.tr](https://onlineislemler.egm.gov.tr/sayfalar/ihbar.aspx) · siber@egm.gov.tr
+- Ayrıca CİMER ([cimer.gov.tr](https://cimer.gov.tr), 150)
+
+---
+
+## 11 Aralık 2026 — 19:00 videosu: Android'den Windows'a kablosuz dosya (Quick Share)
+
+**Quick Share for Windows**, Google'ın ücretsiz uygulaması. Telefona bir şey kurman gerekmiyor, Android 6 ve üstünde Quick Share zaten var.
+
+- İndir: [android.com/quick-share/with-windows-pc](https://www.android.com/intl/tr_tr/quick-share/with-windows-pc/)
+- Gereksinim: 64 bit Windows 10 ve üstü (ARM'li bilgisayarlarda Windows 11), Android 6 ve üstü, iki cihazda da Bluetooth ve Wi-Fi açık, cihazlar en fazla 5 metre uzakta.
+- Samsung bilgisayarın varsa Google'ınkini değil, [Microsoft Store'daki Samsung Quick Share](https://apps.microsoft.com/detail/9pctgdfxvzlj)'i kur.
+
+### Telefondan bilgisayara
+1. Bilgisayarda uygulamayı aç, Google hesabınla gir, görünürlüğü seç (Herkes / Kişiler / Cihazların).
+2. Telefonda dosyayı aç → **Paylaş** → **Quick Share** → listeden bilgisayarını seç.
+3. Dosya bilgisayarda **İndirilenler › Quick Share** klasörüne gelir. Aynı Google hesabındaki cihazlar arasında onay bile istemez.
+
+### Bilgisayardan telefona
+- Dosyayı uygulamanın penceresine sürükle (ya da dosyaya sağ tıkla → **Quick Share ile gönder**), telefonu seç, telefonda **Kabul et**.
+
+Kaynak: [Google Android Yardım: Quick Share ile Android ve Windows arasında dosya paylaşma](https://support.google.com/android/answer/13801258)
+
+---
+
+## 11 Aralık 2026 — 13:00 videosu: Excel'de saatlerini geri verecek 3 özellik
+
+### 1. Hızlı Doldurma (Ctrl + E)
+- İlk satıra istediğin sonucu örnek olarak yaz (ör. "Ayşe Yılmaz" yanına "Ayşe"), sonraki hücrede **Ctrl + E**'ye bas ya da **Veri › Hızlı Doldurma**. Excel düzeni anlayıp sütunu doldurur.
+- Çalışmıyorsa: **Dosya › Seçenekler › Gelişmiş › Otomatik Olarak Hızlı Doldurma** işaretli olsun.
+- Kaynak: [Microsoft Destek: Hızlı Doldurma'yı kullanma](https://support.microsoft.com/tr-tr/office/excel-de-h%C4%B1zl%C4%B1-doldurma-y%C4%B1-kullanma-3f9bcf1e-db93-4890-94a0-1578341f73f7)
+
+### 2. Resimden Veri
+- **Veri › Resimden › Dosyadan Resim** (fotoğraf) ya da **Panodan Resim** (ekran görüntüsü, Win + Shift + S ile al). Sonucu gözden geçir, **Veri Ekle**.
+- Türkçe karakterleri destekliyor. Fotoğraf düz ve net olsun, sadece tabloyu içersin.
+- Microsoft 365 için Excel'de (Windows, Mac, web, iPhone/Android) var.
+- Kaynak: [Microsoft Destek: Resimden veri ekleme](https://support.microsoft.com/tr-tr/excel/insert-data-from-picture)
+
+### 3. ÇAPRAZARA (XLOOKUP)
+- Örnek: `=ÇAPRAZARA(E2;A2:A6;C2:C6;"Bulunamadı")` → E2'deki ürünü A sütununda bulur, aynı satırdaki C fiyatını getirir; yoksa "Bulunamadı" yazar.
+- DÜŞEYARA'dan farkı: sonuç sütunu solda da olabilir, sütun numarası saymazsın.
+- Excel 2021, 2024, Microsoft 365 ve ücretsiz web Excel'de var; Excel 2016/2019'da **yok**.
+- Kaynak: [Microsoft Destek: ÇAPRAZARA işlevi](https://support.microsoft.com/tr-tr/excel/functions/xlookup-function)
+
+---
+
+## 11 Aralık 2026 — Carousel: iPhone'unda yıllardır kapalı duran 7 özellik
+
+Hepsi ücretsiz, hepsi iOS'ta hazır. Yollar Apple'ın Türkçe destek sayfalarından.
+
+1. **Arkaya Dokun** (iOS 14+, iPhone 8 ve sonrası): Ayarlar › Erişilebilirlik › Dokunma › Arkaya Dokun › Çift Dokunma ya da Üç Kez Dokunma → eylem seç (ekran resmi, kestirme…). [Apple](https://support.apple.com/tr-tr/111772)
+2. **Canlı Metin**: Kamera'yı yazıya tut, sarı çerçeve çıkınca **Metni Algıla** düğmesine dokun → Kopyala, Çeviri, Paylaş; telefon numarası ve adrese tek dokunuş. [Apple](https://support.apple.com/tr-tr/guide/iphone/iphcf0b71b0e/ios)
+3. **Konuyu arka plandan ayır** (iOS 16+, iPhone XS/XR ve sonrası): Fotoğraflar'da kişiye ya da hayvana basılı tut → Kopyala, Çıkartma Ekle, Paylaş. [Apple](https://support.apple.com/tr-tr/102460)
+4. **Klavye = izleme dörtgeni**: Klavye açıkken **Boşluk** çubuğuna basılı tut, klavye açık griye dönünce parmağını kaydır, imleç gelir. [Apple](https://support.apple.com/tr-tr/guide/iphone/iph1a9cae52c/ios)
+5. **Arka Plan Sesleri** (iOS 15+): Ayarlar › Erişilebilirlik › Ses ve Görsel › Arka Plan Sesleri → aç, ses seç; **Sesi Sayaç ile Durdur** ile kendiliğinden kapansın. [Apple](https://support.apple.com/tr-tr/109346)
+6. **Ses Tanıma**: Ayarlar › Erişilebilirlik › Ses ve Ad Tanıma › Ses Tanıma → aç, **Sesler**'den kapı zili, siren, bebek ağlaması seç; kendi kapı zilini de öğretebilirsin. ⚠️ Apple'ın uyarısı: acil ya da yüksek riskli durumlarda buna güvenme. [Apple](https://support.apple.com/tr-tr/guide/iphone/iphf2dc33312/ios)
+7. **Su Terazisi**: Ölçüm uygulaması (İzlenceler klasöründe) › **Su Terazisi** → telefonu yüzeye daya, yeşil olunca düz. [Apple](https://support.apple.com/tr-tr/guide/iphone/iphbd435673d/ios)
+
+---
+
 ## 10 Aralık 2026 — 20:30 videosu: Bedava yapay zekâ sertifikası ya da rozeti veren 5 kurs
 
 Beşi de 10 Aralık 2026'da resmi sayfalarından kontrol edildi. Hepsi ücretsiz, hepsi başlangıç seviyesi, kod bilmen gerekmiyor. Üçü "sertifika" değil dijital rozet ya da kupa veriyor, yanlarına yazdım.
