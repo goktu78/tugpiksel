@@ -5,6 +5,78 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
+## 12 Aralık 2026 — 20:30 videosu: Öğrenciysen bedava kullanabileceğin 5 ücretli program
+
+Hepsi şirketlerin kendi resmi öğrenci programı. Başvururken okul e-postanı kullan; bazıları ek olarak öğrenci belgesi ya da kayıt kontrolü istiyor. Eğitim lisansları ticari işte kullanılamaz.
+
+### 1. GitHub Öğrenci Paketi (GitHub Student Developer Pack)
+- Ne veriyor: öğrenci olduğun sürece ücretsiz **GitHub Pro** ve onlarca ortak teklif (ör. 1 yıllık ücretsiz .TECH alan adı, JetBrains öğrenci lisansı, bulut kredileri).
+- Nasıl: [education.github.com/pack](https://education.github.com/pack) → **Sign up for Student Developer Pack** → okul e-postan ve öğrenci belgenle doğrula.
+
+### 2. JetBrains Student Pack (IntelliJ IDEA Ultimate, PyCharm, WebStorm ve diğer IDE'ler)
+- Ne veriyor: bütün JetBrains IDE'leri ve .NET araçları ücretsiz, her yıl yenilenir. Mezun olunca 2 yıl %40 indirim.
+- Şart: tam zamanlı, en az 1 yıllık programda öğrenci olmak. Doğrulama: üniversite e-postası, ISIC/ITIC kart ya da GitHub Öğrenci Paketi.
+- Nasıl: [jetbrains.com/academy/student-pack](https://www.jetbrains.com/academy/student-pack/) → **Apply for Student Pack**.
+
+### 3. Notion Education Plan
+- Ne veriyor: tek kişilik çalışma alanı için ücretsiz plan, 10 GB dosya alanı, 30 günlük sayfa geçmişi, 100 misafire kadar.
+- Şart: üniversite ya da yüksekokul öğrencisi olmak ve okul e-postanın Notion hesabının **ana e-postası** olması (kişisel Gmail ile olmaz). Yılda bir okul e-postanla yeniden doğrularsın.
+- Nasıl: Notion'da sol menü → **Settings** → **Upgrade plan** → eğitim planını seç. Kaynak: [notion.com/help/notion-for-education](https://www.notion.com/help/notion-for-education)
+
+### 4. Figma for Education
+- Ne veriyor: Figma ve FigJam'in **Professional** sürümü öğrencilere ve eğitmenlere ücretsiz.
+- Nasıl: [figma.com/education/apply](https://www.figma.com/education/apply) → eğitim durumunu doğrula, Education ekibini oluştur. Süre dolunca yeniden başvurursun.
+
+### 5. Autodesk Education Plan (AutoCAD, Fusion, Revit, Maya, 3ds Max…)
+- Ne veriyor: uygun öğrencilere Autodesk yazılımlarına **1 yıllık ücretsiz** tek kullanıcılı erişim, uygunluğun sürdükçe her yıl yenilenir. Özellikler ücretli sürümle aynı, yalnız eğitim amaçlı.
+- Nasıl: [autodesk.com/education/edu-software/overview](https://www.autodesk.com/education/edu-software/overview) → ürünü seç → hesabını oluştur ve öğrenciliğini doğrula.
+
+---
+
+## 12 Aralık 2026 — 19:00 videosu: sonra. 1.3 çıktı, kaydettiğin her şey kendi kutusunda
+
+**sonra.**, gördüğün videoyu, linki, ürünü kaydedip otomatik kategorileyen uygulama. Ücretsiz indir → [App Store](https://apps.apple.com/tr/app/id6819872471) · [Google Play](https://play.google.com/store/apps/details?id=com.goktug.sonra)
+
+### 1.3'te neler var
+1. **Gördüğün her şeyi kaydet:** Reels, TikTok, YouTube, linkler.
+2. **Kendiliğinden kutusuna girer:** İzle · Git · Oku · Satın Al · Yap.
+3. **Emin değilse sana sorar:** "Doğru kutu?" sorusunda doğru kutuyu tek dokunuşla seçersin.
+4. **Yaptın mı? Kaydır, bitti:** sağa kaydırınca tamamlandı olur (Satın Al'da "Aldım").
+5. **Bugün ne yapsam?** Kaydettiklerinden sana bir öneri çıkarır, beğenmezsen **Başka**'ya dokun.
+6. **Neyi ne kadar kaydettiğini gör:** Profil'de toplam, bekleyen ve tamamlanan kayıtların, kutu kutu.
+
+### Nasıl kaydedilir
+- **iPhone:** Instagram, TikTok, YouTube ya da Safari'de **Paylaş** → listede sonra. yoksa **••• (Diğer)** → **Sonra'ya Kaydet**.
+- **Android:** **Paylaş** → uygulama listesinden **sonra.**'yı seç.
+- Kaydettiğin şey otomatik kategorilenir, uygulamada ilgili kutuda bulursun.
+
+---
+
+## 12 Aralık 2026 — 13:00 videosu: Kurunca asla silemeyeceğin 4 tarayıcı eklentisi
+
+Dördü de ücretsiz. Chrome Web Mağazası'ndan kurulur; Edge, Brave ve Opera gibi Chromium tabanlı tarayıcılara da aynı mağazadan eklenir.
+
+### 1. uBlock Origin Lite
+- Reklamları, izleyicileri ve kötü amaçlı siteleri kurar kurmaz engeller. Açık kaynak, Raymond Hill (gorhill).
+- Kur: [Chrome Web Mağazası](https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh?hl=tr) · Firefox kullanıyorsan tam sürüm [uBlock Origin](https://addons.mozilla.org/tr/firefox/addon/ublock-origin/).
+- İpucu: araç çubuğundaki simgeye tıklayıp kaydırıcıyla o site için engelleme seviyesini (Temel / Optimal / Tam) değiştirebilirsin.
+
+### 2. Dark Reader
+- Beyaz siteleri karanlık moda çevirir. Simgeye tıkla → **Açık/Kapalı**; parlaklık, kontrast ve site listesi ayarlanabilir.
+- Kur: [Chrome Web Mağazası](https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh?hl=tr) (Chrome, Edge ve Firefox'ta ücretsiz; Safari sürümü ücretli).
+
+### 3. Bitwarden
+- Açık kaynak şifre yöneticisi. Ücretsiz planda **sınırsız şifre, sınırsız cihaz**; telefon uygulamasıyla aynı kasayı kullanırsın. Şifre üretici ve otomatik doldurma da bedava.
+- Kur: [Chrome Web Mağazası](https://chromewebstore.google.com/detail/bitwarden-password-manager/nngceckbapebfimnlniiiahkandclblb?hl=tr) · Planlar: [bitwarden.com/pricing](https://bitwarden.com/pricing/)
+- Ana şifreni unutursan Bitwarden bile kurtaramaz; bir yere güvenle not et.
+
+### 4. Google Çeviri
+- Sayfada kelimeyi ya da cümleyi seç → yanında çıkan **Çeviri simgesine** tıkla → çeviri balonu sayfanın üstünde açılır. Simgeye tıklamadan direkt açılsın istersen eklenti seçeneklerinde "hemen göster" seçeneğini aç.
+- Kur: [Chrome Web Mağazası](https://chromewebstore.google.com/detail/google-translate/aapbdbdomjkkjkaonfhkkikfgjllcleb?hl=tr)
+- Not: Bütün sayfayı çevirmek için eklentiye gerek yok, Chrome'un adres çubuğundaki çeviri simgesini kullan.
+
+---
+
 ## 11 Aralık 2026 — 20:30 videosu: Bu 5 mesajdan biri geldiyse dolandırılıyorsun
 
 Videodaki beş mesaj gerçek örneklerin yeniden yazılmış hali. Hepsinde aynı taktik var: **acele ettirmek, linke bastırmak, bilgi ya da para almak.**
