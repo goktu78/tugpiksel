@@ -5,6 +5,106 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
+## 13 Aralık 2026 — 20:30 videosu: ChatGPT'yi senin gibi konuşturan 5 özel talimat
+
+Aşağıdaki bloğu olduğu gibi kopyala, yapıştır. İstediğin satırı silebilir, kendine göre değiştirebilirsin.
+
+```
+Kısa ve net cevap ver. Gereksiz giriş cümlesi yazma, doğrudan konuya gir.
+Benimle sen diye, samimi ve günlük Türkçeyle konuş.
+Emin olmadığın bir şey varsa bunu açıkça söyle, bilgi uydurma.
+Sorum eksik ya da belirsizse cevaplamadan önce bana kısa bir soru sor.
+Uzun cevapların sonunda en önemli noktaları üç maddelik bir özetle ver.
+```
+
+### ChatGPT'de nereye yapıştırılır
+- **Web ve masaüstü:** **Ayarlar** → **Kişiselleştirme** → **Özel talimatlar** altında **ChatGPT** → metni **ChatGPT talimatları** alanına yapıştır → **Kaydet**.
+- **iOS ve Android:** **Ayarlar** → **ChatGPT'yi özelleştir** → **Özelleştirmeyi etkinleştir** açık olsun → **Özel talimatlar** alanına yapıştır.
+- Bütün planlarda var, ücretsiz planda da (Free ve Go'da en fazla 1.500 karakter). Kaydettiğin an mevcut sohbetler dahil hepsine uygulanır. Kaynak: [OpenAI Yardım Merkezi](https://help.openai.com/tr-tr/articles/8096356-chatgpt-custom-instructions)
+
+### Claude'da nereye yapıştırılır
+- Sol alttaki baş harflerine tıkla → **Settings (Ayarlar)** → **Your Claude** (eski düzende **Account**) → **Instructions** alanına yapıştır. Bütün sohbetlerine uygulanır. Kaynak: [Claude Yardım Merkezi](https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features)
+
+---
+
+## 13 Aralık 2026 — 19:00 videosu: ChatGPT'de yazdıklarının modeli eğitmesini kapatan 2 ayar
+
+ChatGPT Free, Plus ve Pro gibi kişisel hesaplarda sohbetlerin model eğitiminde kullanılması **varsayılan olarak açık**. İki ayar var, ikisi de ücretsiz planda çalışıyor.
+
+### 1. "Modeli herkes için iyileştir"i kapat
+- **Web:** profil menüsü → **Ayarlar** → **Veri kontrolleri** → **Modeli herkes için iyileştir** seçeneğini kapat.
+- **iOS ve Android:** kenar çubuğunu aç → profil simgesi → **Ayarlar** → **Veri kontrolleri** → **Modeli herkes için iyileştir**'i kapat.
+- Hesap genelinde geçerli: bir kere kapatınca web'de de telefonda da kapalı. Kayıtlı sohbetlerini silmez.
+- Dikkat: bir cevaba **beğen / beğenme** verirsen o sohbetin tamamı yine eğitimde kullanılabilir.
+- Kaynak: [ChatGPT'de veri kontrolleri](https://help.openai.com/tr-tr/articles/7730893-data-controls-in-chatgpt)
+
+### 2. Özel sorular için Geçici sohbet
+- Yeni sohbet aç → **Geçici** ya da **Geçici sohbet** seçeneğini seç → ilk mesajını gönder.
+- Geçici kaldığı sürece geçmişinde görünmez, bellek oluşturmaz, modelleri geliştirmek için kullanılmaz. Güvenlik amacıyla en fazla 30 gün saklanabilir.
+- Kaydedersen normal sohbete döner ve hesabının ayarlarına tabi olur.
+- Kaynak: [ChatGPT'de geçici sohbet](https://help.openai.com/tr-tr/articles/8914046-temporary-chat-in-chatgpt)
+
+---
+
+## 13 Aralık 2026 — 13:00 videosu: Ücretli sandığın ama Microsoft'un bedava verdiği 3 araç
+
+### 1. Clipchamp (video kurgu)
+- Kişisel hesapla ücretsiz plan: temel kurgu araçları, ücretsiz stok medya, **filigransız 1080p** dışa aktarma. Premium özellikler için ücretli plan var.
+- Nasıl: tarayıcıdan [app.clipchamp.com](https://app.clipchamp.com) (Edge ya da Chrome) ya da Microsoft Store'daki Windows uygulaması; Microsoft hesabınla giriş yap.
+- Kaynak: [Clipchamp ürünleri ve fiyatları](https://support.microsoft.com/en-us/Clipchamp/what-clipchamp-products-are-there-and-what-s-their-cost)
+
+### 2. Telefon Bağlantısı (Phone Link)
+- Android telefonundaki mesajları okuyup yanıtla, aramaları bilgisayardan yap ve al, bildirimleri ve son fotoğrafları gör. iPhone desteği de var.
+- Gereken: Windows 10 (Ekim 2022 güncellemesi ve sonrası) ya da Windows 11, Android 10 ve üstü; ikisi aynı Wi-Fi'da.
+- Nasıl: çoğu Windows bilgisayarda yüklü gelir. Bilgisayarda **Telefon Bağlantısı**'nı aç, telefona **Link to Windows (Windows'a Bağlan)** uygulamasını kur, ekrandaki QR koduyla eşle.
+- Kaynak: [microsoft.com/tr-tr/windows/sync-across-your-devices](https://www.microsoft.com/tr-tr/windows/sync-across-your-devices) · [Kurulum ve gereksinimler](https://support.microsoft.com/help/4531293)
+
+### 3. Microsoft Designer
+- Yazıyla görsel, çıkartma, davetiye üret; fotoğrafın arka planını kaldır ya da bulanıklaştır. Microsoft hesabıyla ücretsiz, her ay yenilenen ücretsiz kredilerle (her yapay zekâ işlemi 1 kredi). Kişisel, ticari olmayan kullanım için.
+- Nasıl: [designer.microsoft.com](https://designer.microsoft.com) ya da App Store / Google Play'deki uygulama.
+- Kaynak: [Designer SSS](https://support.microsoft.com/en-us/designer/frequently-asked-questions-about-microsoft-designer)
+
+---
+
+## 13 Aralık 2026 — Carousel: ChatGPT'ye para vermeden işini yarıya indiren 6 ücretsiz site
+
+### 1. Gemini Notebook (eski adı NotebookLM) · ücretsiz · web
+- PDF, YouTube videosu ya da siteden cevap verir, konuyu podcast gibi anlatır.
+- Yeni not defteri aç, **Add sources** ile PDF ya da link ekle → sorunu sor (cevap sadece senin kaynaklarından gelir) → **Studio > Audio Overview** ile sesli özet.
+- İpucu: Ayarlar'dan çıktı dilini Türkçe yap, sesli özet de Türkçe gelsin.
+- Link: [notebooklm.google](https://notebooklm.google)
+
+### 2. Google AI Studio · ücretsiz · web
+- Gemini modellerini abonelik olmadan kullan, kalıcı talimatla kendi asistanını kur.
+- Google hesabınla gir → **Run settings > System Instructions**'a talimatını yaz → mesajını yaz, **Run**'a bas.
+- Not: ücretsiz kullanımda verilerin ürün geliştirmede kullanılabilir, gizli belge yükleme.
+- Link: [aistudio.google.com](https://aistudio.google.com)
+
+### 3. Perplexity · ücretsiz plan, günde 3 Pro arama
+- Sorunu internette arar, cevabı numaralı kaynaklarla verir; her iddiayı tıklayıp kontrol edersin.
+- Sorunu yaz → cevaptaki numaralara tıkla, kaynağı aç → zor sorular için **Pro Search**.
+- Not: ücretsiz planda ayda 1 Research sorgusu var.
+- Link: [perplexity.ai](https://www.perplexity.ai)
+
+### 4. Gamma · 400 kredi hediye, Türkçe arayüz
+- Konudan ya da kendi metninden dakikalar içinde sunum çıkarır, PowerPoint ve PDF indirirsin.
+- **Create New AI > Paste** → metnini yapıştır, bölümler arasına `---` koy → **Preserve this exact text** ile cümlelerin aynen kalsın.
+- Not: ücretsiz krediler yenilenmez, metni önce hazırla.
+- Link: [gamma.app](https://gamma.app)
+
+### 5. Napkin AI · ücretsiz, haftada 500 kredi
+- Metni diyagrama, akış şemasına, infografiğe çevirir.
+- Metnini yapıştır → paragrafın yanındaki mavi **Generate Visual** → görseli seç, PNG ya da PDF indir.
+- Not: ücretsiz planda görselde Napkin logosu olur.
+- Link: [napkin.ai](https://www.napkin.ai)
+
+### 6. Claude · ücretsiz plan, web, masaüstü, mobil
+- Uzun metin yazar, PDF ve tablo analiz eder, web'de arar. Ücretsiz planda 5 projeye kadar.
+- [claude.ai](https://claude.ai)'ye gir → sol alttaki **+** ile dosyanı yükle → sorunu yaz; sürekli iş için **Proje** aç.
+- Not: ücretsiz kullanım hakkı belirli aralıklarla yenilenir, uzun işi tek mesajda topla.
+
+---
+
 ## 12 Aralık 2026 — 20:30 videosu: Öğrenciysen bedava kullanabileceğin 5 ücretli program
 
 Hepsi şirketlerin kendi resmi öğrenci programı. Başvururken okul e-postanı kullan; bazıları ek olarak öğrenci belgesi ya da kayıt kontrolü istiyor. Eğitim lisansları ticari işte kullanılamaz.
