@@ -5,6 +5,89 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
+## 14 Aralık 2026 — 20:30 videosu: WhatsApp'ta hiç açmadığın 5 özellik
+
+Hepsi ücretsiz, WhatsApp'ın kendi özelliği, ek uygulama yok. Göremiyorsan önce WhatsApp'ı App Store ya da Google Play'den güncelle. Yollar WhatsApp Yardım Merkezi'nden.
+
+### 1. Sohbet kilidi
+- Seçtiğin sohbeti Face ID, parmak izi ya da telefon şifresiyle açılan ayrı bir klasöre gizler. Bildirimde kişi adı ve mesaj görünmez, sadece "WhatsApp" yazar.
+- **Android:** sohbeti basılı tut → ⋮ (üç nokta) → **Sohbeti kilitle**.
+- **iPhone:** sohbeti basılı tut → **Sohbeti kilitle**.
+- Kilitli sohbetleri görmek için sohbet listesini aşağı kaydır → **Kilitlenmiş sohbetler**. İstersen **Ayarlar → Gizli kod** ile ayrı bir kod koyup klasörü tamamen gizleyebilirsin.
+- Kaynak: [Sohbet kilidi](https://faq.whatsapp.com/764072925284841?locale=tr_TR)
+
+### 2. Kendine mesaj
+- Kendine not, link, fotoğraf, belge at. Telefon ile WhatsApp Web/masaüstü arasında dosya taşımanın en kısa yolu.
+- **Nasıl:** yeni sohbet düğmesine dokun → listenin en üstünde kendi adın **(Sen)** → yaz, gönder. Sabitlersen hep en üstte durur.
+
+### 3. Bilinmeyen kullanıcıları sessize al
+- Rehberinde olmayan, daha önce konuşmadığın numaralardan gelen WhatsApp aramalarında telefonun çalmaz. Aramalar yine **Aramalar** sekmesinde ve bildirimlerde görünür.
+- **Android:** ⋮ → **Ayarlar** → **Gizlilik** → **Aramalar** → **Bilinmeyen kullanıcıları sessize al**'ı aç.
+- **iPhone:** **Ayarlar** (ya da profil resmin) → **Gizlilik** → **Aramalar** → **Bilinmeyen kullanıcıları sessize al**'ı aç.
+- Not: o kişiyi sen arar ya da mesaj atarsan ondan gelen aramalar artık sessize alınmaz.
+- Kaynak: [Bilinmeyen kullanıcıları sessize alma](https://faq.whatsapp.com/1238612517047244?locale=tr_TR)
+
+### 4. Kısıtlı sohbet (eski adı: Gelişmiş sohbet gizliliği)
+- Açık olduğu sohbette kimse medyaları galerisine otomatik kaydedemez, sohbeti dışa aktaramaz, o sohbette Meta AI kullanamaz ve bağlı cihazlardan (resmi olmayan uygulamalar, yapay zekâ ajanları) sohbete erişemez.
+- **Android:** sohbeti aç → ⋮ → **Kişiyi görüntüle** → **Kısıtlı sohbet** → aç.
+- **iPhone:** sohbeti aç → üstteki ada dokun → **Kısıtlı sohbet** → aç.
+- Gruplarda yalnız yöneticiler açabilir. WhatsApp'ın en yeni sürümü gerekir.
+- Kaynak: [Kısıtlı sohbet hakkında](https://faq.whatsapp.com/715385484388016?locale=tr_TR)
+
+### 5. Tek seferlik sesli mesaj
+- Karşı taraf sesli mesajı bir kez dinler, sonra sohbetten kaybolur. İletilemez, kaydedilemez, yıldız eklenemez. 14 gün içinde açılmazsa silinir.
+- **Nasıl:** sohbette mikrofona basılı tut → kaydı kilitlemek için yukarı kaydır → konuş → **1** simgesine dokun (yeşile döner) → **Gönder**.
+- Aynı **1** simgesi fotoğraf ve videoda da var: medyayı seçince yazı alanının yanındaki **1**'e dokun.
+- Kaynak: [Sesli mesajlar artık daha gizli](https://blog.whatsapp.com/voice-messages-just-got-more-private)
+
+---
+
+## 14 Aralık 2026 — 19:00 videosu: Google Fotoğraflar 2026 yıl özetini paylaşmadan önce yapman gereken 3 şey
+
+Google 7 Aralık 2026'da yıl özetini (Recap) tüm dünyada kademeli olarak açmaya başladı. Ücretsiz; Android ve iPhone'daki Google Fotoğraflar uygulamasında var, bilgisayarda yok.
+
+### Özeti nerede bulursun
+- Google Fotoğraflar'ı App Store ya da Google Play'den güncelle → uygulamanın en üstündeki anılar şeridinde ya da **Koleksiyonlar** sekmesinde.
+
+### Paylaşmadan önce 3 düzenleme
+1. **Fotoğrafı değiştir ya da kaldır:** istemediğin bir kareyi galerinden başka bir fotoğrafla değiştir ya da o anıyı özetten çıkar.
+2. **Kişiyi gizle:** belirli birinin fotoğraflarının özette hiç görünmemesini sağla.
+3. **Müziği değiştir:** özetin şarkısını kendin seç.
+- Bonus: CapCut şablonlarıyla özetteki karelerden sosyal medya videosu yapabilirsin.
+
+### Özet çıkmadıysa
+- **Yüz grupları** açık olsun ve hangi yüzün sana ait olduğunu seçmiş ol.
+- Bu yılın fotoğrafları için **yedekleme** açık olsun, yıl içinde yeterince fotoğraf çekmiş ol.
+- Uygulama en yeni sürüm olsun. Kademeli açıldığı için birkaç gün sürebilir.
+- Kaynaklar: [Google blog duyurusu](https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/) · [Google Fotoğraflar Yardım: Özetinizi bulma](https://support.google.com/photos/answer/15706520?hl=tr)
+
+---
+
+## 14 Aralık 2026 — 13:00 videosu: Bilmesi illegal hissettiren 5 site
+
+Hepsi ücretsiz, üyelik gerekmeden tarayıcıdan açılıyor.
+
+### 1. Have I Been Pwned — [haveibeenpwned.com](https://haveibeenpwned.com)
+- E-posta adresini yaz → **Check**. Adresinin hangi şirketlerin veri sızıntılarında çıktığını tek tek gösterir.
+- Çıktıysa: o sitedeki şifreni ve aynı şifreyi kullandığın her yeri değiştir, iki adımlı doğrulamayı aç. **Notify Me** ile yeni sızıntıda e-posta alabilirsin.
+- Site aramaları kaydetmediğini söylüyor; temiz çıkman "hiç sızmadı" demek değil, sadece bilinen sızıntılarda yok demek.
+
+### 2. Wayback Machine — [web.archive.org](https://web.archive.org)
+- Kutuya bir sitenin adresini yapıştır → takvimden tarih seç → sayfanın o günkü kayıtlı halini aç. Silinmiş ya da değiştirilmiş sayfalar için birebir.
+- Kendin de arşivletebilirsin: sayfadaki **Save Page Now** kutusuna adresi yapıştır.
+
+### 3. VirusTotal — [virustotal.com](https://www.virustotal.com)
+- **URL** sekmesine şüpheli linki yapıştır ya da **File** ile dosya yükle. 70'ten fazla antivirüs ve tarama servisinin sonucunu tek ekranda görürsün.
+- Dikkat: yüklediğin dosyalar güvenlik firmalarıyla paylaşılır. Kişisel belge, kimlik, sözleşme gibi şeyleri YÜKLEME; sadece şüpheli link ve tanımadığın dosyalar için kullan.
+
+### 4. Radio Garden — [radio.garden](https://radio.garden)
+- Dünyayı çevir, yeşil noktalardan birine dokun: o şehirden şu an yayın yapan radyolar çalar. Uygulaması da ücretsiz (reklamsız sürüm ücretli).
+
+### 5. WindowSwap — [window-swap.com](https://www.window-swap.com)
+- **Open a window somewhere in the world**'e bas: dünyanın bir yerinde birinin penceresinden çekilmiş bir manzara videosu açılır. Her basışta başka bir ülke. Ücretsiz; tüm arşiv ve yer imleri için isteğe bağlı ücretli üyelik var.
+
+---
+
 ## 13 Aralık 2026 — 20:30 videosu: ChatGPT'yi senin gibi konuşturan 5 özel talimat
 
 Aşağıdaki bloğu olduğu gibi kopyala, yapıştır. İstediğin satırı silebilir, kendine göre değiştirebilirsin.
