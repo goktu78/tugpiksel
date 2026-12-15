@@ -5,6 +5,102 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
+## 15 Aralık 2026 — 20:30 videosu: Telefonunda gizli menü açan 5 kod
+
+Kodları telefonun **Telefon** uygulamasındaki tuş takımına yaz. Çoğu yazar yazmaz açılır, bazılarında arama tuşuna basman gerekir. Bunlar **bakmak için**: açılan menülerde ayar değiştirme (özellikle ağ türü, radyo ayarları), aramaların ya da mobil verinin bozulabilir. Sıfırlama yapan kod bu listede YOK. Marka, yazılım sürümü ve operatöre göre bazıları çalışmayabilir; bu telefonun bozuk olduğu anlamına gelmez.
+
+### 1. IMEI kodu (neredeyse her telefonda)
+```
+*#06#
+```
+- Telefonun IMEI numarasını gösterir (çift SIM'de iki tane). Telefon çalınırsa ya da ikinci el alırken kayıt kontrolü için lazım olur. Numarayı kimseyle paylaşma.
+- iPhone'da ayrıca: Ayarlar → Genel → Hakkında.
+- Kaynak: [IMEI (Wikipedia)](https://en.wikipedia.org/wiki/International_Mobile_Equipment_Identity)
+
+### 2. Android test menüsü (bazı Android telefonlarda)
+```
+*#*#4636#*#*
+```
+- Telefon bilgisi (sinyal gücü dBm olarak, ağ türü), pil ve Wi-Fi bilgisi, kullanım istatistikleri.
+- Yeni Samsung telefonların çoğunda kapalı; Pixel ve birçok başka markada açılır. Samsung'da Google'ın Telefon uygulamasını varsayılan yaparak çalıştığı bildiriliyor.
+- Kaynak: [PCMag](https://www.pcmag.com/explainers/these-secret-phone-codes-unlock-hidden-features), [ZDNET](https://www.zdnet.com/article/secret-phone-codes-unlock-hidden-features-on-your-android-iphone)
+
+### 3. Samsung donanım testi (Samsung Galaxy)
+```
+*#0*#
+```
+- Ekran renkleri, dokunmatik, hoparlör, titreşim, sensörler, kamera testi. İkinci el telefon alırken çok işe yarar. Çıkmak için Geri.
+- Açılmazsa: Ayarlar → Güvenlik ve gizlilik → **Otomatik Engelleyici** bu kodları engelliyor olabilir. Resmi alternatif: **Samsung Members** → Tanılama.
+- Kaynak: [Android Authority](https://www.androidauthority.com/secret-dial-codes-samsung-phones-3684761)
+
+### 4. iPhone saha testi (Field Test)
+```
+*3001#12345#*
+```
+- Yazıp **ara** tuşuna bas. Operatör, bağlı olduğun baz istasyonu ve sinyalin gerçek gücü (RSRP, dBm) görünür. Sıfıra yakın = güçlü: yaklaşık -80 çok iyi, -100 idare eder, -120 kopmak üzere.
+- Kaynak: [ZDNET](https://www.zdnet.com/article/secret-phone-codes-unlock-hidden-features-on-your-android-iphone)
+
+### 5. Arama yönlendirme kontrolü (operatöre bağlı)
+```
+*#21#
+```
+- Aramalarının koşulsuz olarak başka bir numaraya yönlendirilip yönlendirilmediğini operatöre sorar. Sadece sorgu, bir şey değiştirmez.
+- Bilmediğin bir yönlendirme görürsen operatörünü ara. Birinin seni bir kodu tuşlamaya ikna etmeye çalışması dolandırıcılık işaretidir.
+
+---
+
+## 15 Aralık 2026 — 19:00 videosu: Windows'a geçen hafta gelen 3 yenilik
+
+Microsoft'un Aralık 2026 güncellemesi (**KB5135566**, 8 Aralık 2026) ile geliyor. Windows 11 25H2 ve 26H2, ücretsiz. Yenilikler **kademeli** açılıyor: aynı güncellemeyi alan iki bilgisayar farklı görünebilir. Görmüyorsan **Ayarlar → Windows Update → Güncelleştirmeleri denetle**.
+
+### 1. Yeni Çalıştır penceresi
+- Win + R ile açılan 30 yıllık Çalıştır kutusu yeniden yazıldı: Windows 11 tasarımı, karanlık mod.
+- **Açmak için:** Ayarlar → Sistem → **Gelişmiş** → en üstteki **Çalıştır** (Run dialog) anahtarını aç → Win + R.
+- `~\` yazınca doğrudan kullanıcı klasörüne gider. Eskisine dönmek için aynı anahtarı kapat.
+- Kaynak: [Microsoft Learn: Modern Run dialog](https://learn.microsoft.com/en-us/windows/advanced-settings/modern-run), [Windows Command Line blogu](https://devblogs.microsoft.com/commandline/the-new-run-dialog-faster-cleaner-and-more-capable/)
+
+### 2. Yüz tanıma karanlık odada
+- Windows Hello yüz tanıma, karanlıkta ekranı kısa süre aydınlatıp seni tanıyabiliyor. Varsayılan kapalı.
+- **Açmak için:** Ayarlar → Hesaplar → Oturum açma seçenekleri → **Yüz tanıma (Windows Hello)** → ekran parlaklığını yüz tanıma sırasında otomatik ayarlama seçeneğini aç (Microsoft'un notundaki adı: "Automatically adjust screen brightness during face recognition").
+- Windows Hello yüz tanımayı destekleyen kamera gerekir.
+
+### 3. Yapışkan Tuşlar uyarısı içinden kapanıyor
+- Shift'e yanlışlıkla 5 kez basınca çıkan Yapışkan Tuşlar (ya da Filtre Tuşları / Geçiş Tuşları) uyarısında artık kısayolu doğrudan kapatabiliyorsun.
+- Bildirim ve sesleri yönetmek için: Ayarlar → Erişilebilirlik → Klavye → **Bildirim tercihleri**.
+- Kaynak: [KB5132057 sürüm notları (Microsoft)](https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132057-windows-11-25h2-26h2-update), [KB5135566](https://support.microsoft.com/kb/5135566)
+
+---
+
+## 15 Aralık 2026 — 13:00 videosu: Android'inde yıllardır kapalı duran 4 özellik
+
+Hepsi ücretsiz, Android'in kendi özelliği. Menü adları markaya ve sürüme göre biraz değişir; bulamazsan Ayarlar'daki arama kutusuna adını yaz.
+
+### 1. Bildirim geçmişi
+- Yanlışlıkla kaydırıp sildiğin bildirimleri (son 24 saat) ve ertelenenleri tekrar görürsün.
+- **Nasıl:** Ayarlar → **Bildirimler** → **Bildirim geçmişi** → aç. Bazı cihazlarda olmayabilir.
+- Kaynak: [Android'de bildirimleri kontrol etme](https://support.google.com/android/answer/9079661?hl=tr)
+
+### 2. Uygulama sabitleme
+- Telefonu birine (çocuğa) verdiğinde ekrandaki uygulamadan çıkamaz.
+- **Açmak için:** Ayarlar → **Güvenlik** (ya da Güvenlik ve konum) → **Gelişmiş** → **Uygulama sabitleme** → aç. Kaldırırken PIN/desen/şifre istensin.
+- **Sabitlemek için:** Genel Bakış'ı (son uygulamalar) aç → uygulamanın üstündeki simgeye dokun → **Sabitle**.
+- **Kaldırmak için:** hareketle gezinmede yukarı kaydırıp basılı tut; 3 düğmede **Geri** ve **Genel Bakış**'ı birlikte basılı tut.
+- Kaynak: [Ekranları sabitleme](https://support.google.com/android/answer/9455138?hl=tr)
+
+### 3. Wi-Fi şifresini QR ile paylaş (Android 10 ve sonrası)
+- **Pixel ve çoğu Android:** Ayarlar → Ağ ve internet → İnternet → bağlı ağ → **Paylaş** → QR kod çıkar.
+- **Samsung:** Ayarlar → Bağlantılar → Wi-Fi → bağlı ağın yanındaki ayar simgesi → **QR kodu**.
+- Karşıdaki kişi kamerasıyla okutur, şifreyi söylemene gerek kalmaz.
+- Kaynak: [Samsung destek](https://www.samsung.com/ae/support/mobile-devices/how-to-share-your-wi-fi-password-without-typing-it/)
+
+### 4. Seçerek Arat (Circle to Search)
+- Ekrandaki herhangi bir şeyi, uygulamadan çıkmadan Google'da aratırsın.
+- **Nasıl:** ekranın altındaki ana sayfa düğmesine ya da gezinme çubuğuna basılı tut → aramak istediğin şeyi daire içine al, karala ya da dokun → sonuçlar alttan açılır.
+- Pixel 6 ve sonrası dahil belirli Android modellerinde (ör. yeni Samsung Galaxy'ler) var. Çıkmazsa Google'ın varsayılan dijital asistan olduğundan emin ol, Google uygulamasını güncelle.
+- Kaynak: [Seçerek Arat ile ekranınızda arama yapma](https://support.google.com/android/answer/14508957?hl=tr)
+
+---
+
 ## 14 Aralık 2026 — 20:30 videosu: WhatsApp'ta hiç açmadığın 5 özellik
 
 Hepsi ücretsiz, WhatsApp'ın kendi özelliği, ek uygulama yok. Göremiyorsan önce WhatsApp'ı App Store ya da Google Play'den güncelle. Yollar WhatsApp Yardım Merkezi'nden.
