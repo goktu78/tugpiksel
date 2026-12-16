@@ -5,6 +5,99 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
+## 16 Aralık 2026 — 20:30 videosu: Yapay zekâya asla yazmaman gereken 5 şey
+
+Neden: Google, Gemini Gizlilik Merkezi'nde açıkça yazıyor: *"İnceleme uzmanlarının görmesini ya da Google'ın makine öğrenimi teknolojileri de dahil olmak üzere hizmetlerimizi geliştirmek için kullanmasını istemediğiniz gizli bilgileri lütfen girmeyin."* İncelenen sohbetler üç yıla kadar saklanabiliyor ([kaynak](https://support.google.com/gemini/answer/13594961?hl=tr)). ChatGPT'de de ücretsiz ve Plus hesaplarda konuşmaların model eğitiminde kullanılması **varsayılan olarak açık** ([kaynak](https://help.openai.com/tr-tr/articles/7730893-data-controls-in-chatgpt)).
+
+### 1. Kimlik numaran (TC kimlik, pasaport, ehliyet no)
+- **Güvenli yol:** Form ya da dilekçe yazdıracaksan numaranın yerine `XXXXXXXXXXX` yaz, son halini kendin doldur. Belge fotoğrafı yüklüyorsan önce numarayı karala.
+
+### 2. Kart ve banka bilgin (kart no, son kullanma, CVV, internet bankacılığı şifresi)
+- **Güvenli yol:** Ekstreni analiz ettirmek istiyorsan yalnız tutar ve kategori sütunlarını kopyala; kart ve hesap numaralarını sil. IBAN'ı da `TRXX ...` diye yaz.
+
+### 3. Şifrelerin ve SMS doğrulama kodların
+- **Güvenli yol:** Şifre ürettirmek yerine şifre yöneticisinin üreticisini kullan (Chrome'da Google Şifre Yöneticisi, Bitwarden, KeePassXC). Doğrulama kodu hiçbir yapay zekâya, hiçbir kişiye verilmez.
+
+### 4. Başkasının sağlık bilgisi (annenin tahlili, arkadaşının raporu)
+- **Güvenli yol:** Ad, TC, doğum tarihi, hastane adını sil; yalnız değerleri yaz ("hemoglobin 11,2, referans 12–16"). Sonucu mutlaka doktora sor; yapay zekâ teşhis koymaz.
+
+### 5. İşyerinin gizli belgeleri (sözleşme, müşteri listesi, maaş tablosu, kaynak kod)
+- **Güvenli yol:** Şirketinin onayladığı kurumsal sürüm yoksa yapıştırma. Gerekirse şirket ve kişi adlarını "A Şirketi", "Müşteri 1" diye değiştir, rakamları yuvarla.
+
+### Ek: Yazdıklarının eğitimde kullanılmasını kapat
+- **ChatGPT:** Profil → Ayarlar → Veri kontrolleri → "Modeli herkes için iyileştir" kapalı. Tek seferlik konuşmalar için **Geçici sohbet**.
+- **Gemini:** [myactivity.google.com/product/gemini](https://myactivity.google.com/product/gemini) → Gemini Uygulamaları Etkinliği'ni kapat.
+
+---
+
+## 16 Aralık 2026 — 19:00 videosu: Chrome'da sızmış şifreni 10 saniyede bul
+
+**Google Şifre Yöneticisi → Kontrol** (ücretsiz, Chrome'a yerleşik). Kaydettiğin şifrelerden bir veri ihlalinde ortaya çıkanları gösterir; tekrar kullandığın ve zayıf şifreleri de ayrıca listeler.
+
+### Bilgisayarda
+1. Chrome'da sağ üstteki **Diğer** (üç nokta) menüsü.
+2. **Şifreler ve otomatik doldurma** → **Google Şifre Yöneticisi**.
+3. Sol tarafta **Kontrol**'ü seç.
+- Kısa yol: adres çubuğuna `chrome://password-manager/checkup` yaz.
+
+### Telefonda
+- Chrome → üç nokta → **Şifre Yöneticisi** → şifre kontrolü bölümü. Google hesabındaki şifreler için web'den: [passwords.google.com](https://passwords.google.com) → Şifre Kontrolü.
+
+### Çıkan şifreler için
+- Önce **güvenliği ihlal edilmiş** olanları değiştir, sonra aynı şifreyi kullandığın diğer sitelerdekileri. Mümkünse iki adımlı doğrulamayı aç.
+- Kaynak: [Chrome Yardım: Kayıtlı şifrelerinizi kontrol etme](https://support.google.com/chrome/answer/10311524?hl=tr), [Chrome'da şifreleri yönetme](https://support.google.com/chrome/answer/95606?hl=tr)
+
+---
+
+## 16 Aralık 2026 — 13:00 videosu: iPhone'da Düşük Güç Modu'nu otomatik açan 3 otomasyon
+
+Hepsi iPhone'da yüklü gelen **Kestirmeler** uygulamasıyla, ücretsiz. Başlangıç her seferinde aynı:
+**Kestirmeler → Otomasyon → sağ üstteki + → Kişisel Otomasyon Yarat** → başlatıcıyı seç → **Sonraki** → **İşlem Ekle** → "Düşük Güç Modu" işlemini ara, ekle → **Bitti**. (Resmi adımlar: [Kestirmeler Kullanma Kılavuzu](https://support.apple.com/tr-tr/guide/shortcuts/apdfbdbd7123/ios))
+
+### 1. Pil %20'nin altına inince aç
+- Başlatıcı: **Pil Düzeyi** → kaydırıcıyı %20'ye getir → **Altına İndiğinde**.
+- İşlem: Düşük Güç Modu → **Aç**.
+
+### 2. Şarja takınca kapat, çıkarınca aç
+- İki ayrı otomasyon: Başlatıcı **Şarj Aleti** → **Bağlı** → Düşük Güç Modu **Kapat**. İkincisi **Bağlı Değil** → **Aç**.
+
+### 3. Her gece 23:00'te aç
+- Başlatıcı: **Günün Belirli Bir Saati** → 23:00 → **Yinele: Günlük**. İşlem: Düşük Güç Modu → **Aç**.
+
+İpucu: Otomasyonu kaydederken her seferinde onay sormasını istemiyorsan, otomasyonun ayarlarında çalıştırmadan önce sorma seçeneğini kapat (iOS sürümüne göre adı değişebilir).
+
+---
+
+## 16 Aralık 2026 — Carousel: Windows'una kurarsan bir daha silmeyeceğin 6 bedava program
+
+Hepsi açık kaynak, ücretsiz, reklamsız. İndirirken yalnız resmi siteyi kullan.
+
+### 1. ShareX — ekran görüntüsü, kayıt, GIF, resimden yazı (Windows)
+- [getsharex.com](https://getsharex.com) · [GitHub: ShareX/ShareX](https://github.com/ShareX/ShareX) · GPL-3.0
+- Varsayılan kısayollar: Print Screen tam ekran, Ctrl + Print Screen bölge seçimi. Görüntüyü açınca ok, yazı, bulanıklaştırma ekleyebilirsin; Araçlar menüsünde OCR (resimden metin).
+
+### 2. Espanso — metin kısaltma (Windows, Mac, Linux)
+- [espanso.org](https://espanso.org) · [GitHub: espanso/espanso](https://github.com/espanso/espanso) · GPL-3.0
+- Kurduktan sonra herhangi bir yere `:espanso` yaz, çalıştığını gör. Kendi kısaltmaların `match/base.yml` dosyasına: `- trigger: ":imza"` ve `replace: "Adın Soyadın ..."`. Alt + Boşluk ile arama çubuğu açılır.
+
+### 3. KeePassXC — çevrimdışı şifre kasası (Windows, Mac, Linux)
+- [keepassxc.org](https://keepassxc.org) · [GitHub: keepassxreboot/keepassxc](https://github.com/keepassxreboot/keepassxc) · GPL
+- Şifreler bilgisayarındaki tek bir şifreli `.kdbx` dosyasında durur; buluta sen koymazsan hiçbir yere gitmez. Tarayıcıda otomatik doldurma için KeePassXC-Browser eklentisi. Ana şifreni unutursan kurtarma YOK, bir yere yaz.
+
+### 4. Bulk Crap Uninstaller — toplu ve artıksız kaldırma (Windows)
+- [bcuninstaller.com](https://www.bcuninstaller.com) · [GitHub: Klocman/Bulk-Crap-Uninstaller](https://github.com/Klocman/Bulk-Crap-Uninstaller) · Apache-2.0
+- Listeden birden fazla programı işaretle → Kaldır. Sonunda kalan klasör ve kayıt artıklarını tarayıp silmeyi önerir. Microsoft/sistem bileşenlerini kaldırmadan önce iki kere düşün.
+
+### 5. WinDirStat — diski ne dolduruyor? (Windows)
+- [windirstat.net](https://windirstat.net) · [GitHub: windirstat/windirstat](https://github.com/windirstat/windirstat) · GPL-2.0
+- C: sürücüsünü seç, tara. Alttaki renkli kutular dosyalar: en büyük kutu en çok yer kaplayan. Kopya dosyaları bulma ve en büyük dosyalar listesi de var. Windows klasöründeki dosyaları elle silme.
+
+### 6. Files — sekmeli, iki panelli dosya gezgini (Windows 10/11)
+- [files.community](https://files.community) · [GitHub: files-community/Files](https://github.com/files-community/Files) · MIT
+- Sekmeler, çift panel, renkli etiketler, komut paleti. Microsoft Store'da da var; site üzerinden de kurulabilir.
+
+---
+
 ## 15 Aralık 2026 — 20:30 videosu: Telefonunda gizli menü açan 5 kod
 
 Kodları telefonun **Telefon** uygulamasındaki tuş takımına yaz. Çoğu yazar yazmaz açılır, bazılarında arama tuşuna basman gerekir. Bunlar **bakmak için**: açılan menülerde ayar değiştirme (özellikle ağ türü, radyo ayarları), aramaların ya da mobil verinin bozulabilir. Sıfırlama yapan kod bu listede YOK. Marka, yazılım sürümü ve operatöre göre bazıları çalışmayabilir; bu telefonun bozuk olduğu anlamına gelmez.
