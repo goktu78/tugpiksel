@@ -5,6 +5,82 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
+## 19 Aralık 2026 — 20:30 videosu: İngilizce konuşmayı bedava çalıştıran 5 prompt
+
+ChatGPT ya da Gemini'nin **ücretsiz** sürümünde çalışır. Metni olduğu gibi kopyala, köşeli parantezli yerleri kendine göre değiştir. Sesli pratik için telefondaki uygulamanın ses modunu kullan (ücretsiz planda kullanım sınırı olabilir).
+
+### 1. Kafede rol oyunu
+```
+Bir kafede garson ol, ben müşteriyim. Sadece İngilizce konuş, kısa cümleler kur. Seviyem [A2/B1/B2]. Her cevabının sonunda benim son cümlemdeki hataları Türkçe açıkla ve doğrusunu yaz. Ben "bitti" diyene kadar devam et.
+```
+(Başka sahne: iş mülakatı, havalimanında check-in, doktor randevusu, otelde şikâyet.)
+
+### 2. Hata düzeltme modu
+```
+Bundan sonra sana İngilizce yazacağım. Her mesajıma önce kısa bir cevap ver, sonra "Düzeltmeler" başlığı altında dilbilgisi ve kelime hatalarımı tek tek göster: yanlış hali → doğru hali → bir cümlelik Türkçe açıklama. Hata yoksa "Hata yok" yaz.
+```
+
+### 3. Kelime tekrar kartları
+```
+Bana [konu: iş hayatı / seyahat / günlük konuşma] üzerine [B1] seviyesinde 10 İngilizce kelime ver. Önce sadece kelimeyi yaz, benden Türkçesini ve bir örnek cümle iste. Cevabımı değerlendir, bilemediklerimi listenin sonunda tekrar sor. En sonda bilemediğim kelimeleri tablo halinde ver.
+```
+
+### 4. Sesli sohbet pratiği (ses modunda)
+```
+Seninle 5 dakika İngilizce sohbet etmek istiyorum. Konu: [hafta sonu planlarım]. Yavaş ve net konuş, her seferinde tek soru sor. Ben takılırsam bana cümlenin başını söyle. Konuşma bitince en sık yaptığım 3 hatayı Türkçe özetle.
+```
+
+### 5. Haftalık seviye testi
+```
+Bana 15 soruluk bir İngilizce seviye testi hazırla: 5 dilbilgisi, 5 kelime, 5 okuma sorusu. Soruları tek tek sor, cevabımı bekle. Sonunda puanımı ve CEFR'e göre tahmini seviyemi (A1–C2) söyle, bir haftalık çalışma için 3 öneri ver.
+```
+Her hafta aynı testi isteyip puanını not al; ilerlemeyi görürsün.
+
+---
+
+## 19 Aralık 2026 — 19:00 videosu: Edge her yazıyı sana Türkçe sesle okusun
+
+**Microsoft Edge → Sesli okuma** (ücretsiz, Edge Windows'ta yüklü gelir).
+
+1. Okumak istediğin sayfayı Edge'de aç.
+2. Sayfada herhangi bir yere **sağ tıkla** → **Sesli okuma**. Ya da **Ayarlar ve daha fazlası (···)** → Sesli okuma (görmüyorsan Diğer araçlar altında).
+3. Kısayol: **Ctrl + Shift + U** (başlatır / durdurur).
+4. Üstte açılan çubukta **Ses seçenekleri** → Türkçe bir ses seç, hızı kaydırıcıyla ayarla.
+- PDF'i Edge'de açınca da aynı kısayol çalışır.
+- Kaynak: [Microsoft Destek: Microsoft Edge'de erişilebilirlik özellikleri → Web'in size sesli okumasını sağlama](https://support.microsoft.com/tr-tr/microsoft-edge/accessibility-features-in-microsoft-edge-4c696192-338e-9465-b2cd-bd9b698ad19a)
+
+---
+
+## 19 Aralık 2026 — 13:00 videosu: Google'da aradığını bulduran 4 işaret
+
+İşaretle kelime arasına **boşluk koyma** (`site:youtube.com` çalışır, `site: youtube.com` çalışmaz).
+
+| İşaret | Ne yapar | Örnek |
+|---|---|---|
+| `"tırnak"` | Tam ifadeyi, o sırayla arar | `"en yüksek bina"` |
+| `site:` | Aramayı tek sitenin içinde tutar | `site:youtube.com kedi videoları` |
+| `-` (eksi) | Kelimeyi sonuçlardan çıkarır | `jaguar hız -araba` |
+| `filetype:` | Yalnız o dosya türünü getirir | `fotoelektrik etki filetype:pdf` |
+
+- Birleştirebilirsin: `"iklim değişikliği" site:edu.tr filetype:pdf`
+- Bonus (aynı sayfada): `before:2024` / `after:2024` ile tarih aralığı.
+- Kaynak: [Google Arama Yardım: Google aramalarını daraltma](https://support.google.com/websearch/answer/2466433?hl=tr)
+
+---
+
+## 19 Aralık 2026 — Carousel: Reklamlı uygulamaların yerine 6 bedava ve reklamsız uygulama
+
+Hepsi açık kaynak ve ücretsiz; reklam yok.
+
+1. **Organic Maps** — çevrimdışı harita ve yol tarifi, yürüyüş/bisiklet rotaları · iPhone + Android · [organicmaps.app](https://organicmaps.app) · [GitHub](https://github.com/organicmaps/organicmaps)
+2. **Aegis Authenticator** — iki adımlı doğrulama kodları şifreli kasada, yedeklenebilir · Android · [getaegis.app](https://getaegis.app) · [GitHub](https://github.com/beemdevelopment/Aegis)
+3. **Fossify Gallery** — reklamsız, internet izni istemeyen galeri; kırp, döndür, gizle · Android · [GitHub](https://github.com/FossifyOrg/Gallery)
+4. **AntennaPod** — hesapsız podcast, otomatik indirme, hız ve uyku zamanlayıcısı · Android · [antennapod.org](https://antennapod.org) · [GitHub](https://github.com/AntennaPod/AntennaPod)
+5. **Catima** — market/mağaza kartlarını barkodla sakla, internet izni yok · Android · [catima.app](https://catima.app) · [GitHub](https://github.com/CatimaLoyalty/Android)
+6. **Breezy Weather** — saatlik tahmin, yağış, hava kalitesi, uyarılar; veri kaynağını sen seç · Android (F-Droid / GitHub) · [GitHub](https://github.com/breezy-weather/breezy-weather)
+
+---
+
 ## 16 Aralık 2026 — 20:30 videosu: Yapay zekâya asla yazmaman gereken 5 şey
 
 Neden: Google, Gemini Gizlilik Merkezi'nde açıkça yazıyor: *"İnceleme uzmanlarının görmesini ya da Google'ın makine öğrenimi teknolojileri de dahil olmak üzere hizmetlerimizi geliştirmek için kullanmasını istemediğiniz gizli bilgileri lütfen girmeyin."* İncelenen sohbetler üç yıla kadar saklanabiliyor ([kaynak](https://support.google.com/gemini/answer/13594961?hl=tr)). ChatGPT'de de ücretsiz ve Plus hesaplarda konuşmaların model eğitiminde kullanılması **varsayılan olarak açık** ([kaynak](https://help.openai.com/tr-tr/articles/7730893-data-controls-in-chatgpt)).
