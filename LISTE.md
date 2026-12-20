@@ -5,6 +5,81 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
+## 20 Aralık 2026 — 20:30 videosu: Windows'un içinde zaten olan 5 araç
+
+Hepsi Windows'ta yüklü gelir, **ücretsiz**, hiçbir şey indirmen gerekmez. En hızlı açma yolu: **Windows tuşu + R** → komutu yaz → **Tamam**.
+
+### 1. Sistem Bilgileri — `msinfo32`
+Bilgisayarın tam kimliği: işlemci, RAM, anakart, BIOS sürümü, sürücüler, Windows sürümü. Teknik servise ya da oyun gereksinimlerine bakarken işe yarar.
+```
+msinfo32
+```
+Raporu dosyaya almak için (Komut İstemi'nde): `msinfo32 /report C:\TEMP\sistem.txt`
+Kaynak: [Microsoft Destek: Microsoft System Information (Msinfo32.exe)](https://support.microsoft.com/en-us/windows/experience/description-of-microsoft-system-information-msinfo32-exe-tool)
+
+### 2. Kaynak İzleyicisi — `resmon`
+Görev Yöneticisi'nin detaylı hali. **Disk** ve **Ağ** sekmelerinde hangi uygulamanın diski ya da interneti o an kullandığını tek tek görürsün; bilgisayar kasınca ilk bakılacak yer.
+```
+resmon
+```
+
+### 3. Windows Bellek Tanılama — `mdsched`
+RAM'inde hata var mı diye test eder. Açınca bilgisayarı **hemen yeniden başlatıp denetlemeyi** ya da bir sonraki açılışta denetlemeyi seçersin; test açılışta kendiliğinden çalışır. (Önce açık işlerini kaydet.)
+```
+mdsched
+```
+Kaynak: [Microsoft Destek (Surface): Windows'un yerleşik tanılama araçları](https://support.microsoft.com/en-gb/surface/performance/windows-doesn-t-respond-or-stops-working-on-surface?nochrome=)
+
+### 4. Pil raporu — `powercfg /batteryreport` (dizüstü)
+Pilin tasarım kapasitesini, şu anki tam şarj kapasitesini ve son günlerin kullanımını gösteren bir HTML rapor çıkarır. Pil ne kadar yıpranmış, buradan anlaşılır.
+1. Başlat'a `cmd` yaz, **Komut İstemi**'ni aç.
+2. Şunu yapıştır:
+```
+powercfg /batteryreport /output "%USERPROFILE%\Desktop\pil-raporu.html"
+```
+3. Masaüstündeki `pil-raporu.html` dosyasını tarayıcıda aç. (`/output` yazmazsan rapor, komutu çalıştırdığın klasöre kaydedilir; yolu ekranda yazar.)
+Kaynak: [Microsoft Learn: Powercfg komut satırı seçenekleri](https://learn.microsoft.com/windows-hardware/design/device-experiences/powercfg-command-line-options)
+
+### 5. Karakter Eşlem — `charmap`
+Klavyede olmayan her simge burada: ©, ™, €, →, ½, yabancı klavyede ç, ş, ğ gibi harfler… Simgeye tıkla → **Seç** → **Kopyala**, sonra istediğin yere yapıştır.
+```
+charmap
+```
+Kaynak: [Microsoft Destek: Karakter Eşlem (Using the Character Map)](https://support.microsoft.com/en-us/word/insert-ascii-or-unicode-latin-based-symbols-and-characters)
+
+---
+
+## 20 Aralık 2026 — 19:00 videosu: Program indirmeden Windows ekranını kaydet
+
+**Ekran Alıntısı Aracı** (Snipping Tool) ile ekran videosu (ücretsiz, Windows 11'de yüklü gelir).
+
+1. **Windows logo tuşu + Shift + R**'ye bas. (Ya da Ekran Alıntısı Aracı'nı aç → **Kaydet** → **Yeni**.)
+2. Ekranında kaydetmek istediğin alanı seç.
+3. Sesini de kaydetmek istiyorsan **mikrofonu** aç.
+4. **Başlat**'a bas. İşin bitince **Durdur**.
+5. Kayıt kendiliğinden **Ekran Kayıtları** klasörüne (Videolar altında) kaydedilir. İstersen **Clipchamp'te Düzenle** ile kırpabilirsin.
+- Kayıt ekranın dikdörtgen bir alanını alır.
+- Kaynak: [Microsoft Destek: Ekran Alıntısı Aracı'nı kullanarak ekran görüntüsü yakalama](https://support.microsoft.com/tr-tr/windows/ekran-al%C4%B1nt%C4%B1s%C4%B1-arac%C4%B1n%C4%B1-kullanarak-ekran-g%C3%B6r%C3%BCnt%C3%BCs%C3%BC-yakalama-00246869-1843-655f-f220-97299b865f6b)
+
+---
+
+## 20 Aralık 2026 — 13:00 videosu: YouTube'u fareye dokunmadan yöneten 5 tuş
+
+Bilgisayarda (tarayıcıda) YouTube izlerken çalışır; önce videoya bir kere tıkla.
+
+| Tuş | Ne yapar |
+|---|---|
+| **J** / **L** | 10 saniye geri / 10 saniye ileri |
+| **.** / **,** | Video duraklatılmışken bir sonraki / önceki kare |
+| **>** / **<** | Oynatma hızını artırır / azaltır (Türkçe klavyede `<` sol Shift'in yanındaki tuş, `>` için Shift ile bas) |
+| **1–9** | Videonun %10–%90'ına atlar (5 = tam ortası), **0** = başına döner |
+| **C** | Altyazıları açar / kapatır |
+
+Bonus: **K** oynat/duraklat, **M** sesi kapat, **F** tam ekran, **Shift + ?** bütün kısayol listesi.
+- Kaynak: [YouTube Yardım: YouTube için klavye kısayolları](https://support.google.com/youtube/answer/7631406?hl=tr)
+
+---
+
 ## 19 Aralık 2026 — 20:30 videosu: İngilizce konuşmayı bedava çalıştıran 5 prompt
 
 ChatGPT ya da Gemini'nin **ücretsiz** sürümünde çalışır. Metni olduğu gibi kopyala, köşeli parantezli yerleri kendine göre değiştir. Sesli pratik için telefondaki uygulamanın ses modunu kullan (ücretsiz planda kullanım sınırı olabilir).
