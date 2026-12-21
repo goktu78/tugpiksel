@@ -5,6 +5,95 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
+## 21 Aralık 2026 — 20:30 videosu: ChatGPT cevabını değiştiren 6 kısa kalıp
+
+Bunlar "gizli komut" değil: mesajın **başına** yazdığın düz talimatlar. ChatGPT'nin ücretsiz sürümünde, Gemini'de ve Claude'da aynı mantıkla çalışır. Kalıbı yaz, iki nokta koy, sonra sorunu yaz.
+
+### 1. Kısaca:
+Uzun, dolgulu cevap yerine tek paragraf.
+```
+Kısaca: Kredi kartı ekstresi ile hesap özeti arasındaki fark ne?
+```
+
+### 2. Tablo yap:
+Karşılaştırmayı satır satır tabloya döker; iki ürün, iki seçenek, iki plan arasında kalınca birebir.
+```
+Tablo yap: A telefonu ile B telefonunu kamera, batarya, güncelleme süresi ve fiyat açısından karşılaştır.
+```
+
+### 3. Beş yaşındaymışım gibi anlat:
+Zor bir konuyu en basit haliyle, benzetmelerle anlatır. Sonra "şimdi lise seviyesinde anlat" diyerek derinleştirebilirsin.
+```
+Beş yaşındaymışım gibi anlat: Enflasyon neden fiyatları artırır?
+```
+
+### 4. Adım adım:
+Yapılacakları numaralı sıraya koyar; kurulum, başvuru, tarif gibi işlerde atlanan adım kalmaz.
+```
+Adım adım: Pasaport randevusu nasıl alınır, yanımda neler olmalı?
+```
+
+### 5. Karşı görüşü de yaz:
+Tek taraflı cevabı dengeler; bir karar verirken artıları kadar eksileri de görürsün.
+```
+Karşı görüşü de yaz: Uzaktan çalışmak verimliliği artırır mı?
+```
+
+### 6. Önce bana soru sor: (en güçlüsü)
+Eksik bilgiyle tahmin yürütmek yerine önce sana 3–5 soru sorar, cevaplarına göre yazar. Kişisel plan, öneri, CV, mesaj taslağı gibi işlerde farkı en çok bu kalıp yaratır.
+```
+Önce bana soru sor, cevaplarımdan sonra yaz: Bana 3 aylık bir İngilizce çalışma planı hazırla.
+```
+
+İpucu: Kalıpları birleştirebilirsin. `Önce bana soru sor, sonra tablo yap: Hangi laptopu almalıyım?`
+
+---
+
+## 21 Aralık 2026 — 19:00 videosu: Telefon kilitliyken bile Gemini Live işini bitiriyor
+
+Google 14 Aralık 2026'da Gemini Live'ı güncelledi: işi söyleyip kapatabiliyor ya da telefonu kilitleyebiliyorsun, iş arka planda sürüyor, bitince bildirim geliyor. **Ücretsiz**, Android ve iPhone'da kademeli açılıyor.
+
+1. **Gemini** uygulamasını aç (Android'de Google uygulaması da güncel olsun).
+2. **Live**'a dokun.
+3. Ne istediğini söyle ya da yaz. Örnekler: kamerayı dolabına tutup "bunları Google E-Tablolar'da listele", ekranı paylaşıp "bu uçuşları bir Google Dokümanı'nda karşılaştır", "yarın toplantıma yakın bir akşam yemeği yeri bul ve takvimime hatırlatıcı ekle".
+4. Live'ı kapatabilir ya da telefonu kilitleyebilirsin; başlayan görevler iptal olmaz. Bitince sohbet güncellenir ve bildirim gelebilir.
+5. İlerlemeyi sohbet çubuğunun üstündeki **Activity** bölümünden takip edebilir, görevi durdurabilirsin (Türkçe arayüzde adı farklı görünebilir).
+6. E-posta göndermek, ortak belgeyi düzenlemek, takvim davetini değiştirmek gibi işlerde Gemini **önce izin ister**.
+
+Şartlar: 18 yaş ve üstü, **kişisel** Google hesabı, Gemini geçmişi (Gemini Uygulamaları Etkinliği) açık. Avrupa Ekonomik Alanı, İngiltere, İsviçre ve Nijerya'da arka plan görevleri yok. Google Türkçe için ayrıca bir not vermedi (70+ dil diyor); senin telefonunda henüz yoksa kademeli geliyor demektir.
+
+Kaynak: [Google Blog: The biggest upgrade to Gemini Live yet](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/) · [Gemini Yardım: Run background tasks in Gemini Live](https://support.google.com/gemini/answer/19051762) · [Gemini Yardım TR: Gemini Live](https://support.google.com/gemini/answer/15274899?hl=tr)
+
+---
+
+## 21 Aralık 2026 — 13:00 videosu: Bilmenin illegal hissettirdiği 4 PowerToys aracı
+
+**PowerToys**, Microsoft'un Windows için yaptığı **ücretsiz ve açık kaynak** araç paketi. Kurulum: Microsoft Store'da "PowerToys" ara ya da Komut İstemi/PowerShell'e yapıştır:
+```
+winget install --id Microsoft.PowerToys --source winget
+```
+Kurduktan sonra **PowerToys Ayarları**'nda her aracı tek tek açıp kapatabilir, kısayollarını değiştirebilirsin.
+
+### 1. Always On Top — `Win + Ctrl + T`
+Seçili pencereyi diğer bütün pencerelerin üstüne sabitler (video, hesap makinesi, not). Aynı kısayol sabitlemeyi kaldırır.
+Kaynak: [Microsoft Learn: Always On Top](https://learn.microsoft.com/tr-tr/windows/powertoys/always-on-top)
+
+### 2. Color Picker — `Win + Shift + C`
+Ekranın herhangi bir yerindeki rengi seçer, kodunu (varsayılan HEX) panoya kopyalar. Sol tık: seç ve düzenleyiciyi aç; tekerlek tıkı: seç ve kapat; sağ tık: kapat.
+Kaynak: [Microsoft Learn: Color Picker](https://learn.microsoft.com/tr-tr/windows/powertoys/color-picker)
+
+### 3. Düz metin yapıştırma — `Ctrl + Win + Alt + V`
+**Gelişmiş Yapıştırma** (Advanced Paste) aracının kısayolu: kopyaladığın yazıyı yazı tipi, renk, bağlantı gibi biçimler olmadan yapıştırır. Pencereli menü için `Win + Shift + V` (Markdown, JSON gibi seçenekler de var; yapay zekâlı seçenekler varsayılan kapalı ve ayrı API anahtarı ister, düz metin için gerekmez).
+Kaynak: [Microsoft Learn: Gelişmiş Yapıştırma](https://learn.microsoft.com/tr-tr/windows/powertoys/advanced-paste)
+
+### 4. FancyZones — `Shift` + sürükle
+Ekranı kendi belirlediğin bölgelere ayırır. Pencereyi sürüklerken **Shift**'e basılı tut, bölgeler görünür; bırakınca pencere oraya oturur.
+- Düzen düzenleyicisi: `` Win + Shift + ` `` (back-tick tuşu; bulamazsan PowerToys Ayarları › FancyZones'tan kısayolu değiştir ya da oradan düzen düzenleyicisini aç)
+- Aynı bölgedeki pencereler arasında geçiş: `Win + PgUp / PgDn`
+Kaynak: [Microsoft Learn: FancyZones](https://learn.microsoft.com/tr-tr/windows/powertoys/fancyzones)
+
+---
+
 ## 20 Aralık 2026 — 20:30 videosu: Windows'un içinde zaten olan 5 araç
 
 Hepsi Windows'ta yüklü gelir, **ücretsiz**, hiçbir şey indirmen gerekmez. En hızlı açma yolu: **Windows tuşu + R** → komutu yaz → **Tamam**.
