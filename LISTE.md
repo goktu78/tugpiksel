@@ -5,6 +5,41 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
+## 23 Aralık 2026 — 20:30 videosu: Sunumu tasarımcı işi gibi gösteren 5 bedava site
+
+Hepsi tarayıcıda açılıyor, hesap açmadan kullanılıyor. Lisans notlarını kendi sayfalarından kontrol etmeyi unutma.
+
+1. **Google Fonts** — ücretsiz, açık lisanslı yazı tipleri; sunumda ve ticari işte kullanılabilir · [fonts.google.com](https://fonts.google.com)
+2. **Unsplash** — ücretsiz yüksek çözünürlüklü fotoğraflar; Unsplash Lisansı ile ticari kullanım serbest, fotoğrafçıyı anmak nazik olur (Unsplash+ işaretli olanlar ücretli) · [unsplash.com](https://unsplash.com)
+3. **Phosphor Icons** — 9.000'den fazla ikon, 6 farklı kalınlık; SVG/PNG indir, MIT lisanslı · [phosphoricons.com](https://phosphoricons.com)
+4. **Coolors** — Boşluk tuşuna bastıkça yeni renk paleti üretir, beğendiğin rengi kilitlersin; temel özellikler ücretsiz, Pro ücretli · [coolors.co](https://coolors.co)
+5. **unDraw** — sunum ve sitelere hazır çizimler; rengini kendi rengine göre değiştirip SVG/PNG indir, atıf gerekmez · [undraw.co](https://undraw.co)
+
+---
+
+## 23 Aralık 2026 — 19:00 videosu: On saniyede belge tara, PDF Drive'da
+
+Android'de Google Drive uygulamasıyla ([resmi yardım sayfası](https://support.google.com/drive/answer/3145835?hl=tr)):
+
+1. Google Drive'ı aç, **sağ alttaki Kamera simgesine** dokun.
+2. Kamerayı belgeye tut; mavi çizgi kırpılacak alanı gösterir. Fotoğrafı çek.
+3. Düzenle: Kırp ve döndür, Filtre, **Temizle** (leke ve parmak izi), başka sayfa için **Ekle (+)**.
+4. **Bitti**'ye dokun, dosya adını yaz, **.pdf** seç (istersen **Konum** ile klasörü seç), **Kaydet**.
+
+Belge aranabilir PDF olarak Drive'a kaydedilir, ücretsiz. İpucu: ana ekrana "Drive taraması" widget'ını eklersen tek dokunuşla tarar.
+
+---
+
+## 23 Aralık 2026 — 13:00 videosu: Bilmenin illegal hissettirdiği 3 minik Windows programı
+
+Üçü de açık kaynak ve Microsoft Store'da ücretsiz.
+
+1. **EarTrumpet** — her uygulamanın sesini görev çubuğundan ayrı ayrı ayarla, uygulamayı başka hoparlöre taşı · [Microsoft Store](https://www.microsoft.com/store/apps/9nblggh516xp) · [GitHub](https://github.com/File-New-Project/EarTrumpet)
+2. **Twinkle Tray** — harici monitörlerin parlaklığını görev çubuğundan kaydırarak ayarla (DDC/CI destekli monitörler), saate göre otomatik ayar ve kısayol · `winget install xanderfrangos.twinkletray` · [Microsoft Store](https://www.microsoft.com/store/productId/9PLJWWSV01LK) · [GitHub](https://github.com/xanderfrangos/twinkle-tray)
+3. **NanaZip** — 7-Zip'in modern hali; ZIP, 7z, RAR gibi arşivleri Windows 10/11 sağ tık menüsünden aç, Akıllı Çıkarma · [Microsoft Store](https://www.microsoft.com/store/productId/9N8G7TSCL18R) · [GitHub](https://github.com/M2Team/NanaZip)
+
+---
+
 ## 23 Aralık 2026 — Carousel: Bilgisayarında bedava ve internetsiz çalışan 5 yapay zekâ programı
 
 Hepsi açık kaynak ve ücretsiz. Modeli bir kere indiriyorsun, sonra internet olmadan bilgisayarında çalışıyor.
