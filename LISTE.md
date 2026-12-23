@@ -5,6 +5,20 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
+## 23 Aralık 2026 — Carousel: Bilgisayarında bedava ve internetsiz çalışan 5 yapay zekâ programı
+
+Hepsi açık kaynak ve ücretsiz. Modeli bir kere indiriyorsun, sonra internet olmadan bilgisayarında çalışıyor.
+
+1. **Jan** — ChatGPT benzeri sohbet; Llama, Gemma, Qwen gibi açık modelleri indirip çevrimdışı kullan · Windows, Mac, Linux · [jan.ai](https://jan.ai) · [GitHub](https://github.com/janhq/jan)
+2. **Buzz** — ses ve video dosyalarını Whisper ile çevrimdışı yazıya döker, İngilizceye çevirebilir · Windows, Mac, Linux · Windows'ta "imzasız uygulama" uyarısında Ek bilgi › Yine de çalıştır · [GitHub](https://github.com/chidiwilliams/buzz)
+3. **Subtitle Edit** — videonun sesinden altyazıyı Whisper ile otomatik çıkarır, zamanlamayı düzeltir, SRT olarak kaydeder · Windows, Mac, Linux · [Konuşmadan metne özelliği](https://niksedk.github.io/subtitleedit-avalonia/features/speech-to-text.html) · [GitHub](https://github.com/SubtitleEdit/subtitleedit)
+4. **Handy** — kısayola bas, konuş, bırak: söylediğin imlecin olduğu yere yazılır; tamamen çevrimdışı · Windows, Mac, Linux · Windows'ta kurulum: `winget install cjpais.Handy` · [handy.computer](https://handy.computer) · [GitHub](https://github.com/cjpais/Handy)
+5. **GPT4All** — LocalDocs ile kendi PDF ve not klasörünü göster, soruları onlara bakarak cevaplasın; ekran kartı gerekmez · Windows, Mac, Ubuntu · [nomic.ai/gpt4all](https://www.nomic.ai/gpt4all) · [GitHub](https://github.com/nomic-ai/gpt4all)
+
+Not: Modeller birkaç GB yer kaplar; büyük modeller için daha çok RAM gerekir.
+
+---
+
 ## 22 Aralık 2026 — 20:30 videosu: Ders çalışmanın en hızlı yolu: 5 bedava prompt
 
 ChatGPT, Gemini ya da Claude'un ücretsiz sürümünde çalışır. Köşeli parantezli yerleri kendi notunla doldur. Cevaplar yanlış olabilir; ders kitabınla karşılaştırmayı unutma.
