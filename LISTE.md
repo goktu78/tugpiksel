@@ -5,6 +5,40 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
+## 24 Aralık 2026 — 20:30 videosu: Telefonundaki 5 gizli çöplük, yılbaşından önce boşalt
+
+Hepsi ücretsiz. Silmeden önce ne gittiğine bak; bazı adımlar geri alınamaz.
+
+1. **WhatsApp** — Ayarlar › **Depolama ve veriler** › **Depolama alanını yönet**. Üstte WhatsApp'ın kapladığı yer yazar; "Öğeleri gözden geçir ve sil" bölümünde **5 MB'tan büyük** ve çok kez iletilmiş dosyaları seçip sil. Sohbet tek tek: sohbet adına dokun › Depolama alanını yönet. Silinen medya yalnız senden silinir, sohbet kalır · [WhatsApp Yardım](https://faq.whatsapp.com/5503646096388294/?cms_platform=android&locale=tr_TR)
+2. **Google Fotoğraflar** — uygulamada sağ üstte profil fotoğrafına dokun › **Bu cihazda yer açın** › Android'de "Cihazda … yer açın", iPhone'da "Bu cihazdan … öğeyi sil" › Sil. Yalnız buluta yedeklenmiş fotoğrafların telefondaki kopyası silinir. iPhone'da sonra Fotoğraflar uygulamasında **Son Silinenler**'i de boşalt · [Google Fotoğraflar Yardım](https://support.google.com/photos/answer/6128843?hl=tr)
+3. **iPhone Saklama Alanı** — Ayarlar › Genel › **iPhone Saklama Alanı**. Önerilerdeki **Kullanılmayanları Kaldır** açılırsa az kullandığın uygulamalar kaldırılır ama belgeleri ve verileri kalır; simgeye dokununca geri yüklenir. Listeden en çok yer kaplayan uygulamayı da görürsün · [Apple Destek](https://support.apple.com/tr-tr/guide/iphone/iph47c931112/ios)
+4. **Files by Google (Android)** — Files uygulaması › Menü › **Temizle** › "İstenmeyen dosyalar" kartında **… MB'ı temizle** › Temizle. Geçici dosya ve önbellekleri kalıcı siler · [Files Yardım](https://support.google.com/files/answer/9713869?hl=tr)
+5. **Chrome önbelleği (Android)** — Chrome › Diğer (⋮) › **Tarama verilerini sil** › zaman aralığını seç › Diğer seçenekler › yalnız **Önbelleğe alınan resimler ve dosyalar**'ı işaretle › **Verileri sil**. Geçmişin ve şifrelerin kalır; çerezleri seçersen sitelerden çıkış yaparsın · [Chrome Yardım](https://support.google.com/chrome/answer/2392709?hl=tr&co=GENIE.Platform%3DAndroid)
+
+---
+
+## 24 Aralık 2026 — 19:00 videosu: 20 dakikalık YouTube videosunu 30 saniyede özetle (Gemini)
+
+Ücretsiz Gemini ile, Google hesabınla.
+
+1. YouTube'da videonun altındaki **Paylaş** › **Kopyala**.
+2. [gemini.google.com](https://gemini.google.com) ya da Gemini uygulamasını aç, bağlantıyı yapıştır ve yanına `özetle` yaz.
+3. Devamında soru sor: `Malzemeleri listele`, `Bu videodan sınavda çıkabilecek 5 soru yaz`, `Hangi adımları atladım?` gibi. Ya da linksiz: `… konusunu anlatan videoları bul`, sonra `İlk videoyu özetle`.
+
+Şart: Gemini'de **Etkinliği Sakla** ayarı açık olmalı ([myactivity.google.com/product/gemini](https://myactivity.google.com/product/gemini)); kapalıyken çalışmaz. Gemini YouTube'daki herkese açık bilgileri kullanır; Live sohbetlerinde bu özellik şimdilik yok · [Gemini Yardım](https://support.google.com/gemini/answer/16622858?hl=tr)
+
+---
+
+## 24 Aralık 2026 — 13:00 videosu: Gemini'nin bedava sürümündeki 3 özellik
+
+Üçü de Türkiye'de Gemini'nin ücretsiz planında listeleniyor ([plan sayfası](https://gemini.google/subscriptions/?hl=tr)).
+
+1. **Beceriler (Skills)** — bir kez yazdığın talimatı kaydet, sohbette `/` yazıp seç; Gemini uygun olduğunda kendisi de kullanır. Beceriler sayfasından boş ya da hazır şablonla oluşturulur. Eski Gem'ler Kasım 2026'dan itibaren kişisel hesaplarda becerilere dönüştürülüyor · [Beceri oluşturma](https://support.google.com/gemini/answer/17094296?hl=tr)
+2. **Canvas** — gemini.google.com'da metin kutusunun altında Dosya ekle › **Canvas**; belge, slayt, uygulama ya da kod yazar, yanda açılan panelde düzenlersin. Sağ üstteki Oluştur ile Sesli Özet'e ya da teste çevirebilirsin · [Canvas Yardım](https://support.google.com/gemini/answer/16047321?hl=tr)
+3. **Deep Research** — konuyu yaz, Gemini yüzlerce kaynağı tarar ve birkaç dakikada kapsamlı bir rapor hazırlar; raporu Canvas panelinden paylaşabilir, dışa aktarabilir ya da Sesli Özet'e çevirebilirsin. Günlük istek sınırı var · [Deep Research Yardım](https://support.google.com/gemini/answer/15719111?hl=tr)
+
+---
+
 ## 23 Aralık 2026 — 20:30 videosu: Sunumu tasarımcı işi gibi gösteren 5 bedava site
 
 Hepsi tarayıcıda açılıyor, hesap açmadan kullanılıyor. Lisans notlarını kendi sayfalarından kontrol etmeyi unutma.
