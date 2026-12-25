@@ -5,6 +5,58 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
+## 25 Aralık 2026 — 20:30 videosu: 5 prompt, 2027 planın on dakikada hazır
+
+ChatGPT ya da Gemini'nin ücretsiz sürümünde, aynı sohbette sırayla kullan. Her birinde soruları cevapla, sonra bir sonrakine geç.
+
+1. **Yılını değerlendir**
+```
+2026 yılımı değerlendirmeme yardım et. Bana tek tek sor: bu yıl beni en çok gururlandıran üç an, enerjimi en çok tüketen üç şey, yarım kalan işler. Her cevabımdan sonra bir sonraki soruya geç. Sonunda kısa bir özet çıkar: neyi sürdürmeliyim, neyi bırakmalıyım?
+```
+2. **Üç hedef seç**
+```
+Bu özete bakarak 2027 için en fazla üç hedef seçmeme yardım et. Her hedefi ölçülebilir yaz (ne, ne kadar, ne zamana kadar). Gerçekçi olmayanı söyle ve küçült. Bana önce hangi alanlarda (sağlık, iş/okul, para, ilişkiler, kişisel gelişim) hedef istediğimi sor.
+```
+3. **Aylara böl**
+```
+Bu üç hedefi on iki aya böl. Her ay için her hedefe tek bir somut adım yaz, tablo yap: Ay | Hedef 1 | Hedef 2 | Hedef 3. İlk ay çok kolay olsun, zorluk yavaş artsın. Haziranda bir ara değerlendirme ayı koy.
+```
+4. **Alışkanlık takibi**
+```
+Bu planı her gün yapılacak en fazla üç küçük alışkanlığa çevir (her biri 10 dakikadan kısa). Bana 30 günlük bir takip tablosu hazırla: satırlar gün, sütunlar alışkanlıklar, kutulara ✓ koyacağım. Bir günü kaçırırsam ne yapacağımı da tek cümleyle yaz.
+```
+5. **Pazar kontrolü**
+```
+Bana her pazar 5 dakikada cevaplayacağım beş kontrol sorusu yaz: bu hafta ne iyi gitti, ne aksadı, neden, gelecek hafta neyi değiştireceğim, plana sadık mıyım (1–10). Ben cevapları buraya yapıştırdığımda planı gerekirse güncelle ve bir sonraki haftanın tek önceliğini söyle.
+```
+
+İpucu: Çıkan aylık tabloyu Google Takvim'e ya da Notion'a geçir. Yapay zekâya sağlık, borç gibi çok kişisel ayrıntıları yazmak zorunda değilsin; genel ifadeler de yeter.
+
+---
+
+## 25 Aralık 2026 — 19:00 videosu: İki harf yaz, e-posta adresinin tamamı çıksın (Metin Değişimi)
+
+Ücretsiz, telefonda zaten var.
+
+**iPhone** — Ayarlar › Genel › Klavye › **Metin Değişimi** › sağ üstte **+** › **İfade** alanına e-posta adresini, **Kestirme** alanına iki harf yaz (ör. `ep`) › Kaydet. Artık `ep` yazınca adres öneri olarak çıkar, boşlukla yerleşir. Yazarken 🌐/😊 tuşuna basılı tutup Klavye Ayarları'ndan da girebilirsin. iCloud açıksa diğer Apple aygıtlarına da gelir · [Apple Destek](https://support.apple.com/tr-tr/guide/iphone/iph6d01d862/ios)
+
+**Android (Gboard)** — Gboard ayarları (klavyedeki ⚙) › **Sözlük** › **Kişisel sözlük** › dili seç › **+** › kelimeyi/adresi yaz, altındaki **Kısayol** alanına iki harf yaz. Kısayolu yazınca öneri çubuğunda çıkar, dokunman yeter.
+
+Fikir: e-posta (`ep`), ev adresi (`ev`), IBAN (`ib`), sık yazdığın cevaplar ("Toplantıdayım, sonra arayacağım"). Kestirme olarak gerçek bir kelime seçme, yoksa her yazışında araya girer.
+
+---
+
+## 25 Aralık 2026 — 13:00 videosu: Google'ın Haritalar'a sakladığı 4 özellik
+
+Hepsi Google Haritalar uygulamasında ücretsiz (Android/iPhone).
+
+1. **Çevrimdışı haritalar** — profil resmin › **Çevrimdışı haritalar** › **Kendi haritanızı seçin** › alanı ayarla › **İndir**. İnternet yokken araçla yol tarifi çalışır; toplu taşıma, bisiklet ve yürüyüş tarifleri çevrimdışı çalışmaz. Bazı ülke ve bölgelerde indirilemeyebilir · [Haritalar Yardım](https://support.google.com/maps/answer/6291838?hl=tr)
+2. **Gerçek zamanlı konum paylaşımı** — profil resmin › **Konum paylaşımı** › **Yeni paylaşım** › süreyi seç (ör. 1 saat ya da "Siz kapatana kadar") › kişiyi seç › **Paylaş**. Google hesabı olmayana "Panoya kopyala" ile 24 saatlik bağlantı gönderebilirsin. İstediğin an aynı menüden durdurursun · [Haritalar Yardım](https://support.google.com/maps/answer/15437054?hl=tr&co=GENIE.Platform%3DAndroid)
+3. **Mesafe ölç** — haritada yer adı olmayan bir noktaya basılı tut (kırmızı raptiye) › **Mesafe ölç** › haritayı kaydırıp **Nokta ekle (+)**. Alttaki sayı kuş uçuşu toplam mesafedir · [Haritalar Yardım](https://support.google.com/maps/answer/1628031?hl=tr&co=GENIE.Platform%3DAndroid)
+4. **Street View'da eski yıllar** — Android: **Katmanlar** › **Street View** › Kapat › mavi çizgilerden birine dokun › **Daha fazla tarih göster** › alttaki banttan yıl seç. Bilgisayarda Pegman'i haritaya sürükle › **Diğer tarihleri göster**. Her konumda geçmiş görüntü yoktur · [Haritalar Yardım](https://support.google.com/maps/answer/3093484?hl=tr&co=GENIE.Platform%3DAndroid)
+
+---
+
 ## 24 Aralık 2026 — 20:30 videosu: Telefonundaki 5 gizli çöplük, yılbaşından önce boşalt
 
 Hepsi ücretsiz. Silmeden önce ne gittiğine bak; bazı adımlar geri alınamaz.
