@@ -5,6 +5,71 @@ Bunu kaybetme: linki **sonra.** uygulamasına kaydet, kendisi kategorilesin → 
 
 ---
 
+## 26 Aralık 2026 — 20:30 videosu: Excel'de 5 formül, beşincisi saatlik işi tek hücrede bitiriyor
+
+Hepsi Microsoft 365, Excel 2021/2024 ve **Excel'in web sürümünde** var (web için ücretsiz Microsoft hesabı yeter). Türkçe Excel'de bağımsız değişkenler **noktalı virgülle (;)** ayrılır. Örnekler şu tabloya göre: A sütunu Ad, B sütunu Şehir, C sütunu Satış (satır 2–8).
+
+1. **EĞERHATA** — formül hata verirse (#YOK, #SAYI/0! …) onun yerine senin yazdığını gösterir. Örnek: listede olmayan birini arayınca #YOK yerine "Bulunamadı".
+```
+=EĞERHATA(DÜŞEYARA("Ali"; A2:C8; 3; YANLIŞ); "Bulunamadı")
+```
+2. **METİNBİRLEŞTİR** — bir aralığı tek hücrede, araya ayraç koyarak birleştirir; boşları atlayabilir.
+```
+=METİNBİRLEŞTİR(", "; DOĞRU; A2:A8)
+```
+3. **SIRALA** — tabloyu formülle sıralar, asıl veri yerinde kalır. Örnek: satışa göre büyükten küçüğe (3. sütun, -1 = azalan).
+```
+=SIRALA(A2:C8; 3; -1)
+```
+4. **BENZERSİZ** — tekrar edenleri atar, temiz liste verir. Örnek: şehirlerin tekrarsız listesi.
+```
+=BENZERSİZ(B2:B8)
+```
+5. **FİLTRE** — şarta uyan bütün satırları tek hücreden çeker. Örnek: yalnız İzmir'dekiler, yoksa "Yok" yaz.
+```
+=FİLTRE(A2:C8; B2:B8="İzmir"; "Yok")
+```
+Birleştirme fikri: `=SIRALA(FİLTRE(A2:C8; B2:B8="İzmir"); 3; -1)` → İzmir'dekileri satışa göre sıralı getirir.
+
+Resmi sayfalar: [BENZERSİZ](https://support.microsoft.com/tr-tr/office/benzersiz-i%C5%9Flevi-c5ab87fd-30a3-4ce9-9d1a-40204fb85e1e) · [FİLTRE](https://support.microsoft.com/tr-tr/office/filtre-i%C5%9Flevi-f4f7cb66-82eb-4767-8f7c-4877ad80c759) · [SIRALA](https://support.microsoft.com/tr-tr/office/s%C4%B1rala-i%C5%9Flevi-22f63bd0-ccc8-492f-953d-c20e8e44b86c) · [METİNBİRLEŞTİR](https://support.microsoft.com/tr-tr/office/metinbirle%C5%9Ftir-i%C5%9Flevi-357b449a-ec91-49d0-80c3-0e8fc845691c) · [EĞERHATA](https://support.microsoft.com/tr-tr/office/e%C4%9Ferhata-i%C5%9Flevi-c526fd07-caeb-47b8-8bb6-63f3e417f611)
+
+---
+
+## 26 Aralık 2026 — 19:00 videosu: Google hesabına hangi cihazlar girmiş? 2 dakikada bak (Güvenlik Kontrolü)
+
+Ücretsiz, telefonda ve bilgisayarda aynı.
+
+**Cihazları gör ve tanımadığını at** — [Google Hesabı](https://myaccount.google.com) › **Güvenlik ve oturum açma** › **Cihazlarınız** › **Tüm cihazları yönet** › tanımadığın cihaza dokun › **Oturumu kapat**. Aynı adla birden fazla oturum görürsen hepsini kapat (Google'ın önerisi). Tanımadığın bir cihaz ya da etkinlik varsa şifreni de değiştir · [Google Hesabı Yardım](https://support.google.com/accounts/answer/3067630?hl=tr)
+
+**Güvenlik Kontrolü** — [myaccount.google.com/security-checkup](https://myaccount.google.com/security-checkup) › **Başlayın**. Cihazlarını, son güvenlik etkinliklerini ve hesabına erişimi olan uygulamaları tek tek gösterir, öneri verir. Yaklaşık 2 dakika.
+
+---
+
+## 26 Aralık 2026 — 13:00 videosu: Beş site, sıfır kurs parası (matematikten kodlamaya)
+
+1. **Khan Academy** — matematik, fen, ekonomi dersleri Türkçe; kâr amacı gütmeyen, tamamen ücretsiz → https://tr.khanacademy.org
+2. **freeCodeCamp** — kodlamayı sıfırdan öğretir (Python, web, veritabanı); kurslar, projeler ve sertifikalar ücretsiz. Arayüz İngilizce, ilerlemeni kaydetmek için ücretsiz hesap → https://www.freecodecamp.org
+3. **Desmos** — denklemi yaz (ör. `y=3sin(x)`), grafiği anında çizer; kaydırıcı ekleyip oynatabilirsin. Türkçe arayüz, ücretsiz, üyelik istemez → https://www.desmos.com/calculator?lang=tr
+4. **Wolfram|Alpha** — integral, denklem, birim çevirme… yaz, cevap ve grafik gelsin (ör. `integrate x^2 sin x`). Temel kullanım ücretsiz; adım adım çözüm Pro'da → https://www.wolframalpha.com
+5. **Google Arts & Culture** — dünyanın müzelerinin koleksiyonları, yüksek çözünürlüklü tablolar ve sanal turlar; ücretsiz, Türkçe → https://artsandculture.google.com
+
+---
+
+## 26 Aralık 2026 — Carousel: Claude'un illegal özelliklerini açıyormuş gibi hissettiren 6 skill
+
+Kaynak: Anthropic'in resmi deposu [anthropics/skills](https://github.com/anthropics/skills) (Apache-2.0). Skill'ler Free, Pro, Max, Team ve Enterprise planlarında var. **Şart:** Claude'da Settings › Capabilities › **Code execution and file creation** açık olsun. İlk dördünü (Anthropic skill'leri) Claude gerektiğinde kendisi kullanır; diğerlerini [skill listesinden](https://claude.ai/customize/skills/yours) açarsın · [Claude Yardım: Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+
+1. **xlsx** — formüllü, grafikli Excel dosyası oluşturur ve düzenler. Örnek: "Bu fiş listesini aylık gelir-gider tablosuna çevir, kâr sütunu ve grafik ekle." → https://github.com/anthropics/skills/tree/main/skills/xlsx
+2. **docx** — başlıklı, içindekiler tablolu, sayfa numaralı Word belgesi yazar/düzenler. Örnek: "Bu notlardan iki sayfalık staj raporu yaz." → https://github.com/anthropics/skills/tree/main/skills/docx
+3. **pptx** — düzenlenebilir PowerPoint sunumu hazırlar. Örnek: "Bu makaleden 8 slaytlık sunum hazırla, konuşmacı notları da olsun." → https://github.com/anthropics/skills/tree/main/skills/pptx
+4. **pdf** — PDF birleştirir, böler, sayfa siler, metin/tablo çıkarır, form doldurur. Örnek: "Bu üç PDF'i birleştir, 2. sayfayı sil." → https://github.com/anthropics/skills/tree/main/skills/pdf
+5. **theme-factory** — sunuma, belgeye, sayfaya 10 hazır renk ve yazı tipi temasından birini uygular ya da yeni tema üretir (örnek skill, listeden aç). → https://github.com/anthropics/skills/tree/main/skills/theme-factory
+6. **algorithmic-art** — p5.js ile kaydırıcılı, özgün üretken sanat yapar: akış alanları, parçacıklar (örnek skill, listeden aç). → https://github.com/anthropics/skills/tree/main/skills/algorithmic-art
+
+İpucu: Kendi skill'ini de yükleyebilirsin: skill klasörünü ZIP yap › claude.ai/plugins › Add › Upload plugin.
+
+---
+
 ## 25 Aralık 2026 — 20:30 videosu: 5 prompt, 2027 planın on dakikada hazır
 
 ChatGPT ya da Gemini'nin ücretsiz sürümünde, aynı sohbette sırayla kullan. Her birinde soruları cevapla, sonra bir sonrakine geç.
